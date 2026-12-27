@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Modified Nov 16, 2026, 5:30 PM --> <!-- James Kim Graphic Designer and Programmer 2027 -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+
+<!-- Fallback PNG (browsers without SVG favicon support, e.g. Safari) -->
+<link rel="icon" type="image/png" href="home-page-images/kimbro-logo.png" sizes="48x48">
+<!-- Preferred: scalable SVG -->
+<link rel="icon" type="image/svg+xml" href="home-page-images/kimbro-logo.svg" sizes="any">
+<!-- 2. For iOS Home Screen and Safari Favorites Grid (The solid PNG version) -->
+<link rel="apple-touch-icon" href="home-page-images/kimbro-ios.png">
+
+  <title>jameskimart</title>
+  <!--<link href="https://fonts.googleapis.com/css?family=Lato: 100,300,400,700|Luckiest+Guy|Oxygen:300,400" rel="stylesheet">-->
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <style>
+    a {/* Changes text color */
+      color: #000000;                        /* Changes text color */
+      text-decoration-line: underline;       /* Ensures the line is visible */
+      text-decoration-color: #0000;       /* Changes underline color independently */
+      text-decoration-thickness: 2px;       /* Optional: changes underline thickness */
+    }
+  </style>
+</head>
+
+<body>
+<div id="click-layer" popover="manual"></div>
+<!-- CLICKABLE INTERACTION ITEM, Lightboxes -->
+<dialog id="lightbox" aria-label="Media viewer">
+  <button type="button" id="lightbox-close" aria-label="Close viewer">&times;</button>
+  <button type="button" id="lightbox-prev" aria-label="Previous slide">&#10094;</button>
+
+  <div id="lightbox-content">
+    <div id="lightbox-media"></div>
+    <div id="lightbox-caption"></div>
+  </div>
+
+  <button type="button" id="lightbox-next" aria-label="Next slide">&#10095;</button>
+</dialog>
+<!-- CLICKABLE INTERACTION ITEM, lightboxes -->
+
+<header>
+<div id="anchorTitle">
+<div style="display:flex; align-items: center; gap:1vw;">
+<a href="./"><img src="home-page-images/kimbro-logo.svg" alt="Kimbro logo" style="height:50px; width: 50px;" class="mainLogo"/></a>
+<h1>James Kim</h1>
+</div>
+<h2 id="subTitle" style="margin-right: 5vw;">RISD, Graphic Design, 2027</h2>
+</div>
+<!-- home name -->
+</header>
+<!-- end sticky header wrapper -->
+<nav>
+  <div id="clickToOpen">
+      <div class="hamburgerMenu">
+        <svg viewBox="0 0 100 80" width="40" fill="currentColor" style="height:4vh;">
+          <rect y="0" width="400" height="6" rx="0"></rect>
+          <rect y="20" width="400" height="6" rx="0"></rect>
+          <rect y="40" width="400" height="6" rx="0"></rect>
+        </svg>
+      </div>
+        <h2 class="hamburgerMenuClose">X</h2>
+  </div><!--CLOSE/OPEN BUTTON-->
+  <ul>
+    <li><a href="./">Home</a></li>
+    <li><a href="./programming/">Programming</a></li>
+    <li><a href="./product-design/">Product Design</a></li>
+    <li><a href="./marketing/">Marketing</a></li>
+    <li><a href="./motion-graphics/">Motion Graphics</a></li>
+    <li class="desktopOption"><a href="#about">About</a></li>
+    <li class="desktopOption"><a href="#contactMe">Contact Me</a></li>
+  </ul>
+</nav>
+
+<main> <!-- Overhead paint drop -->
+  <img src="home-page-images/home-page-drip.png" alt="" id="gifOverlay"> <!-- Overhead paint drop -->
+
+<div class="lobby-image-home">
+  <video autoplay muted loop playsinline>
+  <source src="james-website-photos/lobby-slides/lobby-slides.mp4" type="video/mp4">
+  </video>
+</div>
+<hr><!--BAR OF SEPARATION-->
+
+<h2 class="about" id="about">ABOUT</h2>
+<hr><!--BAR OF SEPARATION-->
+<p id="description">I am a Senior graphic design student and aspire to work with <strong>design studios</strong> in commerce, media, and marketing. I apply my visual and typography experience to UI/UX design, code, production, and concept development for digital platforms, social media marketing, ads, merchandise, and prints.</p>
+
+<hr><!--BAR OF SEPARATION-->
+<h2 class="about">FEATURED</h2>
+<hr><!--BAR OF SEPARATION-->
+
+
+
+<div class="marquee-wrapper">
+  <div class="marquee-track">
+
+<div class="workRowHome">
+    <figure class="portfolio-item-home">
+      <img src="james-website-photos/product-design/superman/superman-fanart-james-kim.webp" class="lightbox-trigger" tabindex="0" role="button"
+      alt="Superman Poster" style="height:100%; width: 100%;"
+      data-images='[{"type":"image","src":"james-website-photos/product-design/superman/superman-fanart-james-kim.webp"},
+      {"type":"image","src":"james-website-photos/product-design/superman/superman-1.webp"}, 
+      {"type":"image","src":"james-website-photos/product-design/superman/superman-2.webp"},
+      {"type":"image","src":"james-website-photos/product-design/superman/superman-3.webp"}]'
+      data-caption="<strong>Superman Poster</strong><br> Fanart for the Superman movie by James Gunn. Plotter printed. 2024. <br><a href='https://www.instagram.com/p/DMBfbnZBhEp/?img_index=1' target='_blank' rel='noopener'> CLICK LINK </a>" 
+      />
+      <figcaption>
+        Superman Poster
+      </figcaption>
+    </figure>
+  
+    <figure class="portfolio-item-home">
+      <img src="james-website-photos/motion-graphics/dog-dunk.webp" class="lightbox-trigger" tabindex="0" role="button"
+      alt="GIF" style="height:100%; width: 100%;" 
+      data-caption="<strong>Barksketball</strong><br> In an improvised group project with 3 people, I was tasked with making a motion graphic for our sports/pet product using the only 2 colors a dog could perceive. 2025." 
+      />
+      <figcaption>
+        Barksketball
+      </figcaption>
+    </figure>
+
+    <figure class="portfolio-item-home">
+    <!--https://img.youtube.com/vi/[VIDEO ID HERE]/maxresdefault.jpg -->
+      <img src="https://img.youtube.com/vi/aqkhn1hJqeo/maxresdefault.jpg" class="lightbox-trigger" tabindex="0" role="button"
+        alt="Motion graphic reel"
+         data-youtube="aqkhn1hJqeo"
+         data-caption="<strong>TYPOGRAPHY MOTION GRAPHIC</strong><br> This is my After Effects Motion Graphic project which I created to give words character.<br> I utilized sound and timing to make a fun but practical display of Text and animation. I discovered my affinity for motion graphics through this video. 2025."
+        >
+        <figcaption>
+          TYPOGRAPHY MOTION GRAPHIC
+        </figcaption>
+    </figure>
+  
+    <figure class="portfolio-item-home">
+      <img src="james-website-photos/product-design/wrath-of-reyath/cover-of-wor.webp" class="lightbox-trigger" tabindex="0" role="button"
+      alt="TTRPG" style="height:100%; width: 100%;"  
+      data-images='[{"type":"youtube","src":"EP4CL4SOmm8"},
+      {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/box-view-1.webp"},
+      {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/box-view-5.webp"},
+      {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/game-view.webp"},
+      {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-stack-1.webp"},
+      {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-stack-2.webp"},
+      {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-stack-3.webp"},
+      {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-stack-4.webp"},
+      {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-stack-5.webp"},
+      {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-stack-6.webp"}]'
+      data-caption="<strong>Wrath of Reyath</strong><br> This was a collaborative project between Me, Emerald Jiang, and my roomate Andrew Liao. We were tasked with visualizing sound data on the street I live, Thayer street, and turn it into an interesting delivery method. My group devised that we make a table top RPG game out of it. We made a project even Wizards of the Coast or Hasbro would be proud of. I was in charge of video documentation and making the cards and part time game rule creation. 2025.<br><a href='https://www.youtube.com/watch?v=EP4CL4SOmm8' target='_blank' rel='noopener'> VIDEO LINK </a>" 
+      />    
+      <figcaption>
+        Wrath of Reyath
+      </figcaption>
+    </figure>
+
+    <figure class="portfolio-item-home">
+      <img src="james-website-photos/product-design/run-to-resist/cover-of-book-1.webp" class="lightbox-trigger" tabindex="0" role="button"
+      alt="Comic" style="height:100%; width: 100%;"  
+      data-images='[{"type":"image","src":"james-website-photos/product-design/run-to-resist/cover-of-book-3.webp"},
+      {"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-3.webp"}, 
+      {"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-8.webp"},
+      {"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-9.webp"},
+      {"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-12.webp"},
+      {"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-14.webp"}]' 
+      data-caption="<strong>Run to Resist</strong><br> This was my interactive narritive driven campaign to encourage kids aged 12-17 to take up running as a cardio fitness support for heart health. This was my attempt at assisting the NIH (National Institute of Health) at encouraging teenagers to resist the increasingly sedentary culture of modern day life. Inspired by Osmosis Jones and Lazy town combined with Genndy Tartakovsky's action illustrations, I made a narritive that would attarct kids to the cause. 2025.<br><a href='https://globalcomix.com/read/19faf3a7-1b66-4077-bf3a-349fb4370829/1' target='_blank' rel='noopener'> CLICK LINK </a>" 
+      />    
+      <figcaption>
+        Run to Resist
+      </figcaption>
+    </figure>
+
+    <figure class="portfolio-item-home">
+      <img src="james-website-photos/product-design/hitop-films-magazine/magazine-4.webp" class="lightbox-trigger" tabindex="0" role="button"
+      alt="Magazine" style="height:100%; width: 100%;"   
+      data-images='[{"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/magazine-1.webp"},
+      {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/magazine-4.webp"}, 
+      {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/gum-box-3.webp"},
+      {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/gum-box-4.webp"},
+      {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/page-spread-in-hand.webp"}]' 
+      data-caption="<strong>Superman Video Essay Magazine</strong><br> I translated a video essay - HITOP FILMS We Needed Superman - to become a film review style magazine. I also included a pack of gum to make the whole thing more pop culture-like. 2025." 
+      />        
+      <figcaption>
+        Superman Video Essay Magazine
+      </figcaption>
+    </figure>
+
+    <figure class="portfolio-item-home">
+      <img src="james-website-photos/programming/gr-game/gr-game-1.webp" class="lightbox-trigger" tabindex="0" role="button"
+      alt="Video Game" style="height:100%; width: 100%;"  
+      data-images='[{"type":"youtube","src":"GlHK0Z0HR_k"},
+      {"type":"image","src":"james-website-photos/programming/gr-game/gr-game-1.webp"},
+      {"type":"image","src":"james-website-photos/programming/gr-game/gr-game-2.webp"}, 
+      {"type":"image","src":"james-website-photos/programming/gr-game/gr-game-3.webp"},
+      {"type":"image","src":"james-website-photos/programming/gr-game/gr-game-4.webp"},
+      {"type":"image","src":"james-website-photos/programming/gr-game/gr-game-5.webp"},
+      {"type":"image","src":"james-website-photos/programming/gr-game/gr-game-6.webp"},
+      {"type":"image","src":"james-website-photos/programming/gr-game/gr-game-7.webp"}]' 
+      data-caption="<strong>Galactic Ranger</strong><br>Sci-Fi action Shooter developed in Unity game engine. 3D modeling with Unity and Cinema 4D. 2026. <br><a href='https://kimbrocomics.itch.io/galactic-ranger' target='_blank' rel='noopener'> GAME LINK </a>" 
+      />
+      <figcaption>
+        Galactic Ranger
+      </figcaption>
+    </figure>
+  
+    <figure class="portfolio-item-home">
+      <img src="james-website-photos/motion-graphics/growth.webp" class="lightbox-trigger" tabindex="0" role="button"
+      alt="GIF" style="height:100%; width: 100%;" 
+      data-caption="<strong>Growing Up</strong><br>Motion graphic animation to promote healthy child care in America. After Effects. 2025." 
+      />
+      <figcaption>
+        Growing Up
+      </figcaption>
+    </figure>
+
+    <figure class="portfolio-item-home">
+      <img src="james-website-photos/motion-graphics/spiker.webp" class="lightbox-trigger" tabindex="0" role="button"
+      alt="GIF" style="height:100%; width: 100%;" 
+      data-caption="<strong>DO NOT TOUCH</strong><br>Motion graphic animation to characterize cactus as a concept. After Effects. 2025" 
+      />    
+      <figcaption>
+        DO NOT TOUCH
+      </figcaption>
+    </figure>
+
+    <figure class="portfolio-item-home">
+      <img src="james-website-photos/marketing/ees-llc/1.webp" class="lightbox-trigger" tabindex="0" role="button"
+      alt="Marketing Add" style="height:100%; width: 100%;"  
+      data-images='[{"type":"image","src":"james-website-photos/marketing/ees-llc/1.webp"},
+      {"type":"image","src":"james-website-photos/marketing/ees-llc/2.webp"}, 
+      {"type":"image","src":"james-website-photos/marketing/ees-llc/3.webp"},
+      {"type":"image","src":"james-website-photos/marketing/ees-llc/4.webp"},
+      {"type":"image","src":"james-website-photos/marketing/ees-llc/5.webp"}]' 
+      data-caption="<strong>Suzette's Travel Ad</strong><br> This is the marketing work I did in my spring Junior internship as a Social Media Marketing Intern for the Brooklyn based organization Envisioned Travels by Suzette. 2026.<br><a href='https://www.instagram.com/p/DWJhTJjDacE/?img_index=1' target='_blank' rel='noopener'> CLICK LINK </a>" 
+      />    
+      <figcaption>
+        Suzette's Travel Ad
+      </figcaption>
+    </figure>
+
+    <figure class="portfolio-item-home">
+      <img src="https://img.youtube.com/vi/9WbIgzPXhu8/maxresdefault.jpg" class="lightbox-trigger" tabindex="0" role="button"
+      alt="Project Look"
+       data-youtube="9WbIgzPXhu8"
+       data-caption="<strong>Project Look Promo Video</strong><br> Over my summer internship of 2025 I filmed and edited a series of promotional videos for the Palo Alto Art Center, bolstering the awarness of many of the city's artists.<br> This video is the promotional video for the Project Look program which lets K-5th grade students from local schools take tours through the PAACF exhibitions. This video calls for Docent volunteers to guide the children and foster creativity. <br><a href='https://www.paloalto.gov/Departments/Community-Services/Arts-Sciences/Palo-Alto-Art-Center/Volunteer/School-Tour-Docents' target='_blank' rel='noopener'> CLICK LINK </a>"
+      >
+      <figcaption>
+        Project Look Promo Video
+      </figcaption>
+    </figure>
+
+    <figure class="portfolio-item-home">
+      <img src="james-website-photos/product-design/superman/superman-fanart-james-kim.webp" class="lightbox-trigger" tabindex="0" role="button"
+      alt="Superman Poster" style="height:100%; width: 100%;"
+      data-images='[{"type":"image","src":"james-website-photos/product-design/superman/superman-fanart-james-kim.webp"},
+      {"type":"image","src":"james-website-photos/product-design/superman/superman-1.webp"}, 
+      {"type":"image","src":"james-website-photos/product-design/superman/superman-2.webp"},
+      {"type":"image","src":"james-website-photos/product-design/superman/superman-3.webp"}]'  
+      data-caption="<strong>Superman Poster</strong><br> Fanart for the Superman movie by James Gunn. Plotter printed. 2024. <br><a href='https://www.instagram.com/p/DMBfbnZBhEp/?img_index=1' target='_blank' rel='noopener'> CLICK LINK </a>" 
+      />
+      <figcaption>
+        Superman Poster
+      </figcaption>
+    </figure>
+
+    <figure class="portfolio-item-home">
+      <img src="james-website-photos/motion-graphics/dog-dunk.webp" class="lightbox-trigger" tabindex="0" role="button"
+      alt="GIF" style="height:100%; width: 100%;" 
+      data-caption="<strong>Barksketball</strong><br> In an improvised group project with 3 people, I was tasked with making a motion graphic for our sports/pet product using the only 2 colors a dog could perceive. 2025." 
+      />
+      <figcaption>
+        Barksketball
+      </figcaption>
+    </figure>
+
+    <figure class="portfolio-item-home">
+    <!--https://img.youtube.com/vi/[VIDEO ID HERE]/maxresdefault.jpg -->
+      <img src="https://img.youtube.com/vi/aqkhn1hJqeo/maxresdefault.jpg" class="lightbox-trigger" tabindex="0" role="button"
+        alt="Motion graphic reel"
+         data-youtube="aqkhn1hJqeo"
+         data-caption="<strong>TYPOGRAPHY MOTION GRAPHIC</strong><br> This is my After Effects Motion Graphic project which I created to give words character.<br> I utilized sound and timing to make a fun but practical display of Text and animation. I discovered my affinity for motion graphics through this video. 2025."
+        >
+        <figcaption>
+          TYPOGRAPHY MOTION GRAPHIC
+        </figcaption>
+    </figure>
+  
+</div>
+  </div>
+</div>
+
+<!-- <button class="scroll-btn scroll-right" onclick="scrollRow(this, 1)">&#10095;</button> <BUTTON>-->
+<!-- </div> BUTTON>-->
+
+<!-- V THIS WHOLE SECTION WILL GIVE ACCESS TO ALL PROJECTS AS A WHOLE V -->
+<hr><!--BAR OF SEPARATION-->
+<h2 class="about">PROJECTS</h2>
+<hr><!--BAR OF SEPARATION-->
+
+
+<h2 class="year">Programming</h2>
+<details>
+  <summary> </summary>
+<div class="workRow"> <!--________v Portfolio Cards v________-->
+
+  <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+    <h2 class="projectTitle">Dead or Alive</h2>    <!-- projectSection Title (youtbe video here)-->
+    <div class="featured-item-section-video">
+        <figure class="portfolio-item-video">
+        <img src="https://img.youtube.com/vi/Omex5xiVX3M/maxresdefault.jpg" class="lightbox-trigger" tabindex="0" role="button"
+        alt="Dead or Alive"
+        data-images='[{"type":"youtube","src":"Omex5xiVX3M"}]' 
+        data-caption="<strong>Dead or Alive</strong><br>This is a website I programmed to compile my photography experience around Rhode Island. I organized my interests, mainly animals and printed art, into categories ranging from Alive to Non Living. 2026.<br><a href='https://creatureo.github.io/deadoralive/' target='_blank' rel='noopener'> CLICK LINK </a>"
+        >
+        <figcaption>
+          Dead or Alive
+        </figcaption>           
+        </figure>
+    </div>
+        <p class="description">This is a website I programmed to compile my photography experience around Rhode Island. I organized my interests, mainly animals and printed art, into categories ranging from Alive to Non Living. 2026.<br><a href='https://creatureo.github.io/deadoralive/' target='_blank' rel='noopener'><strong> CLICK LINK </strong></a></p>
+  </section>
+
+  <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+    <h2 class="projectTitle">Orbit Corp</h2>    <!-- projectSection Title (youtbe video here)-->
+    <div class="featured-item-section-video">
+        <figure class="portfolio-item-video">
+        <img src="https://img.youtube.com/vi/uKitfVYULuk/maxresdefault.jpg" class="lightbox-trigger" tabindex="0" role="button"
+        alt="Orbit Corp"
+        data-images='[{"type":"youtube","src":"uKitfVYULuk"}]' 
+        data-caption="<strong>Orbit Corp</strong><br>This is my coding work I programmed to describe a future of technological advancement, astro-colonization, and degrading Earth conditions that force us, as a human race, to evacuate. 2026.<br><a href='https://creatureo.github.io/orbit/' target='_blank' rel='noopener'> CLICK LINK </a>"
+        >
+        <figcaption>
+          Orbit Corp
+        </figcaption>
+        </figure>
+    </div>
+        <p class="description">This is my coding work I programmed to describe a future of technological advancement, astro-colonization, and degrading Earth conditions that force us, as a human race, to evacuate. 2026.<br><a href='https://creatureo.github.io/orbit/' target='_blank' rel='noopener'><strong> CLICK LINK </strong></a></p>
+  </section>
+
+  <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+    <h2 class="projectTitle">Geiger World</h2>    <!-- projectSection Title (youtbe video here)-->
+    <div class="featured-item-section-video">
+        <figure class="portfolio-item-video">
+        <img src="https://img.youtube.com/vi/03V5rSVrCHE/maxresdefault.jpg" class="lightbox-trigger" tabindex="0" role="button"
+        alt="Geiger World"
+        data-images='[{"type":"youtube","src":"03V5rSVrCHE"}]' 
+        data-caption="<strong>Geiger World</strong><br>This website is an endeavor to log and catalouge all the wonders and interesting facts about radiation, covering science, history, and pop culture as a museum would. 2026.<br><a href='https://creatureo.github.io/geiger235/' target='_blank' rel='noopener'> CLICK LINK </a>"
+        >
+        <figcaption>
+          Geiger World
+        </figcaption>           
+        </figure>
+    </div>
+        <p class="description">This website is an endeavor to log and catalouge all the wonders and interesting facts about radiation, covering science, history, and pop culture as a museum would. 2026.<br><a href='https://creatureo.github.io/geiger235/' target='_blank' rel='noopener'><strong> CLICK LINK </strong></a></p>
+  </section>
+
+  <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+    <h2 class="projectTitle">creatureO Website</h2>    <!-- projectSection Title (youtbe video here)-->
+    <div class="featured-item-section-video">
+        <figure class="portfolio-item-video">
+        <img src="https://img.youtube.com/vi/PRFU-5CN14U/maxresdefault.jpg" class="lightbox-trigger" tabindex="0" role="button"
+        alt="creatureO Website"
+        data-images='[{"type":"youtube","src":"PRFU-5CN14U"}]' 
+        data-caption="<strong>creatureO Website</strong><br>This website compiles all my lessons, exercises, and efforts at making art through code and allowed me to exhibit my own identity as a programmer. 2026.<br><a href='https://creatureo.github.io/' target='_blank' rel='noopener'> CLICK LINK </a>"
+        >
+        <figcaption>
+          creatureO Website
+        </figcaption>           
+        </figure>
+    </div>
+        <p class="description">This website compiles all my lessons, exercises, and efforts at making art through code and allowed me to exhibit my own identity as a programmer. 2026.<br><a href='https://creatureo.github.io/' target='_blank' rel='noopener'><strong> CLICK LINK </strong></a></p>
+  </section>
+
+  <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+    <h2 class="projectTitle">Shoulder Buddy</h2>    <!-- projectSection Title (youtbe video here)-->
+    <div class="featured-item-section-video">
+        <figure class="portfolio-item-video">
+        <img src="https://img.youtube.com/vi/9D0HEhsgO4k/maxresdefault.jpg" class="lightbox-trigger" tabindex="0" role="button"
+        alt="Shoulder Buddy"
+        data-images='[{"type":"youtube","src":"9D0HEhsgO4k"}]' 
+        data-caption="<strong>Shoulder Buddy</strong><br>Shoulder Buddy is a device I programmed using C++ code and arduino supplies such as servos and joystick wiring to make a semi-cybernetic robot arm capable of drawing on a tablet. 2026."
+        >
+        <figcaption>
+          Shoulder Buddy
+        </figcaption>           
+        </figure>
+    </div>
+        <p class="description">Shoulder Buddy is a device I programmed using C++ code and arduino supplies such as servos and joystick wiring to make a semi-cybernetic robot arm capable of drawing on a tablet. 2026.</p>
+  </section>
+
+  <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+    <h2 class="projectTitle">Kimbro Entertainment</h2>    <!-- projectSection Title (youtbe video here)-->
+    <div class="featured-item-section-video">
+        <figure class="portfolio-item-video">
+        <img src="https://creatureo.github.io/KimbroEntertainment/Homepage%20Images/KimbroEntLogo.svg" class="lightbox-trigger" tabindex="0" role="button" style="background: radial-gradient(circle, #B3CCFF, #669EFF);"
+        alt="Kimbro Entertainment Logo"
+        data-images='[{"type":"image","src":"https://creatureo.github.io/KimbroEntertainment/Homepage%20Images/Mittens%20Director.png"}]' 
+        data-caption="<strong>Kimbro Entertainment</strong><br>This is my website acting as my brother's studio's hub and my personal portfolio. I curated his projects and accolades so far here, ranging from directing to writing. I hope you check out his Youtube Channel at KimbroEntertainment. 2026.<br><a href='https://creatureo.github.io/KimbroEntertainment/' target='_blank' rel='noopener'> CLICK LINK </a>" 
+        >
+        <figcaption>
+          Kimbro Entertainment
+        </figcaption>           
+        </figure>
+    </div>
+        <p class="description">This is my website acting as my brother's studio's hub and my personal portfolio. I curated his projects and accolades so far here, ranging from directing to writing. I hope you check out his Youtube Channel at KimbroEntertainment. 2026.<br><a href='https://creatureo.github.io/KimbroEntertainment/' target='_blank' rel='noopener'><strong> CLICK LINK </strong></a></p>
+  </section>
+
+  <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+    <h2 class="projectTitle">Galactic Ranger</h2>    <!-- projectSection Title (youtbe video here)-->
+    <div class="featured-item-section-video">
+        <figure class="portfolio-item-video">
+        <img src="james-website-photos/programming/gr-game/gr-game-1.webp" class="lightbox-trigger" tabindex="0" role="button"
+        alt="Galactic Ranger"
+        data-images='[{"type":"image","src":"james-website-photos/programming/gr-game/gr-game-1.webp"},
+        {"type":"image","src":"james-website-photos/programming/gr-game/gr-game-2.webp"}, 
+        {"type":"image","src":"james-website-photos/programming/gr-game/gr-game-3.webp"},
+        {"type":"image","src":"james-website-photos/programming/gr-game/gr-game-4.webp"},
+        {"type":"image","src":"james-website-photos/programming/gr-game/gr-game-5.webp"},
+        {"type":"image","src":"james-website-photos/programming/gr-game/gr-game-6.webp"},
+        {"type":"image","src":"james-website-photos/programming/gr-game/gr-game-7.webp"},
+        {"type":"youtube","src":"GlHK0Z0HR_k"}]' 
+        data-caption="<strong>Galactic Ranger</strong><br>Sci-Fi action Shooter developed in Unity game engine. 3D modeling with Unity and Cinema 4D. 2025. <br><a href='https://kimbrocomics.itch.io/galactic-ranger' target='_blank' rel='noopener'> GAME LINK </a>" 
+        >
+        <figcaption>
+          Galactic Ranger
+        </figcaption>           
+        </figure>
+    </div>
+        <p class="description">Sci-Fi action Shooter developed in Unity game engine. The video documentation underneath displays the extent of learning Unity in my Junior year as well as coding and asset design. 3D modeling with Unity and Cinema 4D. 2025. <br><a href='https://kimbrocomics.itch.io/galactic-ranger' target='_blank' rel='noopener'><strong> GAME LINK </strong></a></p>
+    </section>
+
+    <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+      <h2 class="projectTitle">Star Voyage</h2>    <!-- projectSection Title (youtbe video here)-->
+      <div class="featured-item-section-video">
+          <figure class="portfolio-item-video">
+          <img src="james-website-photos/programming/old-websites/star-voyage-1.webp" class="lightbox-trigger" tabindex="0" role="button"
+          alt="Star Voyage"
+          data-images='[{"type":"image","src":"james-website-photos/programming/old-websites/star-voyage-1.webp"},
+          {"type":"image","src":"james-website-photos/programming/old-websites/star-voyage-2.webp"}, 
+          {"type":"image","src":"james-website-photos/programming/old-websites/star-voyage-3.webp"}, 
+          {"type":"image","src":"james-website-photos/programming/old-websites/star-voyage-4.webp"}]' 
+          data-caption="<strong>Star Voyage</strong><br> I programmed my first website from Javascript using p5.js and Github publishing. I learned how to code games and 3D effects using Javascript and html. 2024.<br><a href='https://creatureo.github.io/Star-Voyage/' target='_blank' rel='noopener'> CLICK LINK </a>" 
+          >
+          <figcaption>
+            Star Voyage
+          </figcaption>           
+          </figure>
+      </div>
+        <p class="description">I programmed my first website from Javascript using p5.js and Github publishing. I learned <strong>how to code games</strong> and 3D effects using Javascript and html. 2024.<br><a href='https://creatureo.github.io/Star-Voyage/' target='_blank' rel='noopener'><strong> CLICK LINK </strong></a></p>
+      </section>
+
+</div>
+</details> <!-- PROGRAMMING DETAILS -->
+
+
+<h2 class="year">Product Design</h2>
+<details>
+  <summary> </summary>
+<div class="workRow"> <!--________v Portfolio Cards v________-->
+<section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+    <h2 class="projectTitle">Outlook</h2>    <!-- projectSection Title-->
+<div class="featured-item-section">
+    <figure>
+      <img src="james-website-photos/product-design/outlook/display-3.webp" class="lightbox-trigger" tabindex="0" role="button"  
+        alt="Displayed Work" style="height:100%; width: 100%;"  
+        data-images='[{"type":"image","src":"james-website-photos/product-design/outlook/display-1.webp"},
+        {"type":"image","src":"james-website-photos/product-design/outlook/display-2.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/outlook/display-3.webp"},
+        {"type":"image","src":"james-website-photos/product-design/outlook/iphone-video.webp"},
+        {"type":"youtube","src":"NfV_HxrOCEQ"}]' 
+        data-caption="<strong>Outlook</strong><br> This was a behavioral therapy promotional campaign designed to market the benefits of Exposure Therapy as a treatment, fighting stigma around OCD.<br> I was in charge of the caracter and asset design, PAMPHLETS, POSTERS, and the STYLE GUIDE. 2026." 
+        />
+        <figcaption>
+          Outlook Display
+        </figcaption>
+    </figure>
+
+    <figure>
+        <img src="james-website-photos/product-design/outlook/low-res-cover-1.webp" class="lightbox-trigger" tabindex="0" role="button"
+          alt="Posters" style="height:100%; width: 100%;"  
+          data-images='[{"type":"image","src":"james-website-photos/product-design/outlook/poster-1.webp"},
+          {"type":"image","src":"james-website-photos/product-design/outlook/poster-2.webp"}, 
+          {"type":"image","src":"james-website-photos/product-design/outlook/poster-3.webp"},
+          {"type":"image","src":"james-website-photos/product-design/outlook/poster-4.webp"}]' 
+          data-caption="<strong>Outlook</strong><br> This was a behavioral therapy promotional campaign designed to market the benefits of Exposure Therapy as a treatment, fighting stigma around OCD.<br> I was in charge of the caracter and asset design, PAMPHLETS, POSTERS, and the STYLE GUIDE. 2026." 
+          />
+          <figcaption>
+            Outlook Posters
+          </figcaption>
+      </figure>
+
+      <figure>
+        <img src="james-website-photos/product-design/outlook/pamphlet-1.webp" class="lightbox-trigger" tabindex="0" role="button"
+          alt="Pamphlets" style="height:100%; width: 100%;"  
+          data-images='[{"type":"image","src":"james-website-photos/product-design/outlook/pamphlet-1.webp"},
+          {"type":"image","src":"james-website-photos/product-design/outlook/pamphlet-2.webp"}, 
+          {"type":"image","src":"james-website-photos/product-design/outlook/pamphlet-3.webp"},
+          {"type":"image","src":"james-website-photos/product-design/outlook/pamphlet-4.webp"}]' 
+          data-caption="<strong>Outlook</strong><br> This was a behavioral therapy promotional campaign designed to market the benefits of Exposure Therapy as a treatment, fighting stigma around OCD.<br> I was in charge of the caracter and asset design, PAMPHLETS, POSTERS, and the STYLE GUIDE. 2026." 
+          />
+          <figcaption>
+            Pamphlets
+          </figcaption>
+      </figure>
+
+      <figure>
+        <img src="james-website-photos/product-design/outlook/low-res-cover-2.webp" class="lightbox-trigger" tabindex="0" role="button"
+          alt="Style Guide" style="height:100%; width: 100%;"  
+          data-images='[{"type":"image","src":"james-website-photos/product-design/outlook/style-guide-spread-1.webp"},
+          {"type":"image","src":"james-website-photos/product-design/outlook/style-guide-spread-2.webp"}, 
+          {"type":"image","src":"james-website-photos/product-design/outlook/style-guide-spread-3.webp"},
+          {"type":"image","src":"james-website-photos/product-design/outlook/style-guide-spread-4.webp"},
+          {"type":"image","src":"james-website-photos/product-design/outlook/style-guide-spread-5.webp"}, 
+          {"type":"image","src":"james-website-photos/product-design/outlook/style-guide-spread-6.webp"},
+          {"type":"image","src":"james-website-photos/product-design/outlook/style-guide-spread-7.webp"},
+          {"type":"image","src":"james-website-photos/product-design/outlook/style-guide-spread-8.webp"},
+          {"type":"image","src":"james-website-photos/product-design/outlook/style-guide-spread-9.webp"}]'
+          data-caption="<strong>Outlook</strong><br> This was a behavioral therapy promotional campaign designed to market the benefits of Exposure Therapy as a treatment, fighting stigma around OCD.<br> I was in charge of the caracter and asset design, PAMPHLETS, POSTERS, and the STYLE GUIDE. 2026." 
+          />
+          <figcaption>
+            Outlook Style Guide
+          </figcaption>
+      </figure>
+</div>
+    <p class="description">This was a behavioral therapy promotional campaign designed to market the benefits of Exposure Therapy as a treatment, fighting stigma around OCD.<br> I was in charge of the caracter and asset design, <strong>PAMPHLETS, POSTERS, and the STYLE GUIDE</strong>. 2026.</p>
+</section>
+
+    <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+    <h2 class="projectTitle">Wrath of Reyath</h2>    <!-- projectSection Title-->
+    <div class="featured-item-section">
+        <figure>
+        <img src="james-website-photos/product-design/wrath-of-reyath/cover-of-wor.webp" class="lightbox-trigger" tabindex="0" role="button"
+        alt="TTRPG" style="height:100%; width: 100%;"  
+        data-images='[{"type":"youtube","src":"EP4CL4SOmm8"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/box-view-1.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/box-view-2.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/box-view-3.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/box-view-4.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/box-view-5.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/game-view.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cover-of-wor.webp"}]'
+        data-caption="<strong>Wrath of Reyath</strong><br> This was a collaborative project between Me, Emerald Jiang, and my roomate Andrew Liao. We were tasked with visualizing sound data on the street I live, Thayer street, and turn it into an interesting delivery method. My group devised that we make a table top RPG game out of it. We made a project even Wizards of the Coast or Hasbro would be proud of. I was in charge of video documentation and making the cards and part time game rule creation. 2025.<br><a href='https://www.youtube.com/watch?v=EP4CL4SOmm8' target='_blank' rel='noopener'> VIDEO LINK </a>" 
+        />
+        <figcaption>
+          Box
+        </figcaption>    
+         </figure>
+
+        <figure>
+    <img src="james-website-photos/product-design/wrath-of-reyath/line-up-of-characters-on-board.webp" class="lightbox-trigger" tabindex="0" role="button"
+    alt="TTRPG" style="height:100%; width: 100%;"  
+    data-images='[{"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/line-up-of-characters-on-board.webp"},
+    {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/boardgame-showdown.webp"}, 
+    {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/chips-1.webp"},
+    {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/chips-2.webp"},
+    {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/chips-3.webp"},
+    {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/chips-4.webp"},
+    {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/dice-in-hand.webp"},
+    {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/dice.webp"}]'
+    data-caption="<strong>Wrath of Reyath</strong><br> This was a collaborative project between Me, Emerald Jiang, and my roomate Andrew Liao. We were tasked with visualizing sound data on the street I live, Thayer street, and turn it into an interesting delivery method. My group devised that we make a table top RPG game out of it. We made a project even Wizards of the Coast or Hasbro would be proud of. I was in charge of video documentation and making the cards and part time game rule creation. 2025.<br><a href='https://www.youtube.com/watch?v=EP4CL4SOmm8' target='_blank' rel='noopener'> VIDEO LINK </a>" 
+    />    
+    <figcaption>
+      Game Pieces
+    </figcaption>
+        </figure>
+        
+        <figure>
+        <img src="james-website-photos/product-design/wrath-of-reyath/card-spread-3.webp" class="lightbox-trigger" tabindex="0" role="button"
+        alt="CARDS" style="height:100%; width: 100%;"  
+        data-images='[{"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-stack-1.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-stack-2.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-stack-3.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-stack-4.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-stack-5.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-stack-6.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-2.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-4.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-6.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-8.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-10.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-12.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/card-spread-1.webp"}]'
+        data-caption="<strong>Wrath of Reyath</strong><br> This was a collaborative project between Me, Emerald Jiang, and my roomate Andrew Liao. We were tasked with visualizing sound data on the street I live, Thayer street, and turn it into an interesting delivery method. My group devised that we make a table top RPG game out of it. We made a project even Wizards of the Coast or Hasbro would be proud of. I was in charge of video documentation and making the cards and part time game rule creation. 2025.<br><a href='https://www.youtube.com/watch?v=EP4CL4SOmm8' target='_blank' rel='noopener'> VIDEO LINK </a>" 
+        />
+        <figcaption>
+          Card Stack
+        </figcaption>    
+        </figure>
+        
+        <figure>
+        <img src="james-website-photos/product-design/wrath-of-reyath/card-spread-2.webp" class="lightbox-trigger" tabindex="0" role="button"
+        alt="CARDS" style="height:100%; width: 100%;"  
+        data-images='[{"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-1.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-3.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-5.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-7.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-9.webp"},
+        {"type":"image","src":"james-website-photos/product-design/wrath-of-reyath/cards-11.webp"}]'
+        data-caption="<strong>Wrath of Reyath</strong><br> This was a collaborative project between Me, Emerald Jiang, and my roomate Andrew Liao. We were tasked with visualizing sound data on the street I live, Thayer street, and turn it into an interesting delivery method. My group devised that we make a table top RPG game out of it. We made a project even Wizards of the Coast or Hasbro would be proud of. I was in charge of video documentation and making the cards and part time game rule creation. 2025.<br><a href='https://www.youtube.com/watch?v=EP4CL4SOmm8' target='_blank' rel='noopener'> VIDEO LINK </a>" 
+        />
+        <figcaption>
+          Cards
+        </figcaption>    
+      </figure>
+    </div>
+        <p class="description">This was a collaborative project between Me, Emerald Jiang, and my roomate Andrew Liao. We were tasked with visualizing sound data on the street I live, Thayer street, and turn it into an interesting delivery method. 2025.</p>
+    </section>
+
+
+    <section>
+        <h2 class="projectTitle">Superman Video Essay Magazine</h2>    <!-- projectSection Title-->
+    <div class="featured-item-section">
+        <figure>
+        <img src="james-website-photos/product-design/hitop-films-magazine/magazine-4.webp" class="lightbox-trigger" tabindex="0" role="button"
+        alt="Magazine" style="height:100%; width: 100%;"  
+        data-images='[{"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/magazine-1.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/magazine-2.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/magazine-3.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/magazine-4.webp"}]'
+        data-caption="<strong>Superman Video Essay Magazine</strong><br> I translated a video essay - HITOP FILMS We Needed Superman - to become a film review style magazine. I also included a pack of gum to make the whole thing more pop culture-like. 2025." 
+        />
+        <figcaption>
+          Magazine Display
+        </figcaption>        
+        </figure>
+
+        <figure>
+        <img src="james-website-photos/product-design/hitop-films-magazine/page-spread-in-hand.webp" class="lightbox-trigger" tabindex="0" role="button"
+        alt="Magazine Page Spreads" style="height:100%; width: 100%;"  
+        data-images='[{"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/page-spread-1.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/page-spread-2.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/page-spread-3.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/page-spread-4.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/page-spread-5.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/page-spread-6.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/page-spread-7.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/page-spread-8.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/page-spread-9.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/page-spread-10.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/page-spread-11.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/page-spread-12.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/page-spread-13.webp"}]'
+        data-caption="<strong>Superman Video Essay Magazine</strong><br> I translated a video essay - HITOP FILMS We Needed Superman - to become a film review style magazine. I also included a pack of gum to make the whole thing more pop culture-like. 2025." 
+        />
+        <figcaption>
+          Pages
+        </figcaption>  
+        </figure>
+
+        <figure>
+        <img src="james-website-photos/product-design/hitop-films-magazine/gum-box-3.webp" class="lightbox-trigger" tabindex="0" role="button"
+        alt="CARDS" style="height:100%; width: 100%;"  
+        data-images='[{"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/gum-box-3.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/gum-box-4.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/gum-box-5.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/gum-box-6.webp"}, 
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/gum-box-7.webp"}]'
+        data-caption="<strong>Superman Video Essay Magazine</strong><br> I translated a video essay - HITOP FILMS We Needed Superman - to become a film review style magazine. I also included a pack of gum to make the whole thing more pop culture-like. 2025." 
+        />
+        <figcaption>
+          Gum Box Display
+        </figcaption>    
+        </figure>
+
+        <figure>
+        <img src="james-website-photos/product-design/hitop-films-magazine/gum-box-1.webp" class="lightbox-trigger" tabindex="0" role="button"
+        alt="CARDS" style="height:100%; width: 100%;"  
+        data-images='[{"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/gum-box-1.webp"},
+        {"type":"image","src":"james-website-photos/product-design/hitop-films-magazine/gum-box-2.webp"}]'
+        data-caption="<strong>Superman Video Essay Magazine</strong><br> I translated a video essay - HITOP FILMS We Needed Superman - to become a film review style magazine. I also included a pack of gum to make the whole thing more pop culture-like. 2025." 
+        />
+        <figcaption>
+          Box Design
+        </figcaption>    
+        </figure>
+    </div>
+        <p class="description">I translated a video essay - HITOP FILMS We Needed Superman - to become a film review style magazine. I also included a pack of gum to make the whole thing more pop culture-like. 2025.</p>
+    </section>
+
+    
+    <section>
+        <h2 class="projectTitle">Run to Resist</h2>    <!-- projectSection Title-->
+    <div class="featured-item-section">
+        <figure>
+        <img src="james-website-photos/product-design/run-to-resist/cover-of-book-1.webp" class="lightbox-trigger" tabindex="0" role="button"
+        alt="Comic" style="height:100%; width: 100%;"
+        data-images='[{"type":"image","src":"james-website-photos/product-design/run-to-resist/cover-of-book-1.webp"},
+        {"type":"image","src":"james-website-photos/product-design/run-to-resist/cover-of-book-3.webp"},
+        {"type":"image","src":"james-website-photos/product-design/run-to-resist/cover-of-book-2.webp"},
+        {"type":"image","src":"james-website-photos/product-design/run-to-resist/book and hand.webp"}]'
+        data-caption="<strong>Run to Resist</strong><br> This was my interactive narritive driven campaign to encourage kids aged 12-17 to take up running as a cardio fitness support for heart health. This was my attempt at assisting the NIH (National Institute of Health) at encouraging teenagers to resist the increasingly sedentary culture of modern day life. Inspired by Osmosis Jones and Lazy town combined with Genndy Tartakovsky's action illustrations, I made a narritive that would attarct kids to the cause. 2025.<br><a href='https://globalcomix.com/read/19faf3a7-1b66-4077-bf3a-349fb4370829/1' target='_blank' rel='noopener'> CLICK LINK </a>" 
+        /> 
+        <figcaption>
+          Book Display
+        </figcaption>     
+        </figure>
+
+        <figure>
+            <img src="james-website-photos/product-design/run-to-resist/pages-cover.webp" class="lightbox-trigger" tabindex="0" role="button"
+            alt="Comic" style="height:100%; width: 100%;"  
+            data-images='[{"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-0.webp"},
+            {"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-1.webp"},
+            {"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-2.webp"},
+            {"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-3.webp"},
+            {"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-4.webp"},
+            {"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-5.webp"},
+            {"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-6.webp"},
+            {"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-7.webp"},
+            {"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-8.webp"},
+            {"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-9.webp"},
+            {"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-10.webp"},
+            {"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-11.webp"},
+            {"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-12.webp"},
+            {"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-13.webp"},
+            {"type":"image","src":"james-website-photos/product-design/run-to-resist/pages-14.webp"}]'
+            data-caption="<strong>Run to Resist</strong><br> This was my interactive narritive driven campaign to encourage kids aged 12-17 to take up running as a cardio fitness support for heart health. This was my attempt at assisting the NIH (National Institute of Health) at encouraging teenagers to resist the increasingly sedentary culture of modern day life. Inspired by Osmosis Jones and Lazy town combined with Genndy Tartakovsky's action illustrations, I made a narritive that would attarct kids to the cause. 2025.<br><a href='https://globalcomix.com/read/19faf3a7-1b66-4077-bf3a-349fb4370829/1' target='_blank' rel='noopener'> CLICK LINK </a>" 
+            />    
+            <figcaption>
+              Pages
+            </figcaption>  
+            </figure>
+    </div>
+        <p class="description">This was my interactive narritive driven campaign to encourage kids aged 12-17 to take up running as a cardio fitness support for heart health. 2025.<br><a href='https://globalcomix.com/read/19faf3a7-1b66-4077-bf3a-349fb4370829/1' target='_blank' rel='noopener'><strong> CLICK LINK </strong></a></p>
+    </section>
+
+
+
+<section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+    <h2 class="projectTitle">Got Milk?</h2>    <!-- projectSection Title-->
+        <div class="featured-item-section">
+            <figure>
+            <img src="james-website-photos/product-design/got-milk/milk-5.webp" class="lightbox-trigger" tabindex="0" role="button"
+            alt="Got Milk" style="height:100%; width: 100%;"  
+            data-images='[{"type":"image","src":"james-website-photos/product-design/got-milk/milk-1.webp"},
+            {"type":"image","src":"james-website-photos/product-design/got-milk/milk-2.webp"},
+            {"type":"image","src":"james-website-photos/product-design/got-milk/milk-3.webp"},
+            {"type":"image","src":"james-website-photos/product-design/got-milk/milk-4.webp"},
+            {"type":"image","src":"james-website-photos/product-design/got-milk/milk-5.webp"}]'
+            data-caption="<strong>Got Milk?</strong><br>This was my media adaptation project. I used my card making skills from Wrath of Reyath (collaborative board game project) and composed my own parody game of the 90s' TV Got Milk campaign ads. I did this to play into my interest and strength in working with pop culture, mass production, entertainment, and old Americana goods. It's a game that functions similar to Yugioh and uses every character fro mthe 90s' advertisments. 2025.<br><a href='https://youtu.be/xMyls2J2Ydg' target='_blank' rel='noopener'> VIDEO LINK </a>" 
+            />
+            <figcaption>
+              Box
+            </figcaption>  
+            </figure>
+        
+            <figure>
+            <img src="james-website-photos/product-design/got-milk/milk-cards-1.webp" class="lightbox-trigger" tabindex="0" role="button"
+            alt="Superman Poster" style="height:100%; width: 100%;"          
+            data-images='[{"type":"image","src":"james-website-photos/product-design/got-milk/milk-cards-1.webp"},
+            {"type":"image","src":"james-website-photos/product-design/got-milk/milk-cards-2.webp"},
+            {"type":"youtube","src":"xMyls2J2Ydg"}]'
+            data-caption="<strong>Got Milk?</strong><br>This was my media adaptation project. I used my card making skills from Wrath of Reyath (collaborative board game project) and composed my own parody game of the 90s' TV Got Milk campaign ads. I did this to play into my interest and strength in working with pop culture, mass production, entertainment, and old Americana goods. It's a game that functions similar to Yugioh and uses every character fro mthe 90s' advertisments. 2025.<br><a href='https://youtu.be/xMyls2J2Ydg' target='_blank' rel='noopener'> VIDEO LINK </a>" 
+            />
+            <figcaption>
+              Cards
+            </figcaption>  
+            </figure>
+        </div>
+        <p class="description">This was my media adaptation project. I used my card making skills from Wrath of Reyath (collaborative board game project) and composed my own parody game of the 90s' TV Got Milk campaign ads. 2025.</p> 
+    </section>
+
+    <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+      <h2 class="projectTitle">Superman Poster</h2>    <!-- projectSection Title-->
+    <div class="featured-item-section">
+      <figure>
+          <img src="james-website-photos/product-design/superman/superman-fanart-james-kim.webp" class="lightbox-trigger" tabindex="0" role="button"
+            alt="Superman Poster" style="height:100%; width: 100%;"  
+            data-images='[{"type":"image","src":"james-website-photos/product-design/superman/superman-fanart-james-kim.webp"},
+            {"type":"image","src":"james-website-photos/product-design/superman/superman-1.webp"}]'
+            data-caption="<strong>Superman Poster</strong><br> Fanart for the Superman movie by James Gunn. Plotter printed. 2024. <br><a href='https://www.instagram.com/p/DMBfbnZBhEp/?img_index=1' target='_blank' rel='noopener'> CLICK LINK </a>" 
+            />
+            <figcaption>
+              Superman Poster
+            </figcaption>  
+        </figure>
+    
+      <figure>
+          <img src="james-website-photos/product-design/superman/superman-2.webp" class="lightbox-trigger" tabindex="0" role="button"
+            alt="Superman Poster" style="height:100%; width: 100%;"  
+            data-images='[{"type":"image","src":"james-website-photos/product-design/superman/superman-2.webp"},
+            {"type":"image","src":"james-website-photos/product-design/superman/superman-3.webp"}]'
+            data-caption="<strong>Superman Poster</strong><br> Fanart for the Superman movie by James Gunn. Plotter printed. 2024. <br><a href='https://www.instagram.com/p/DMBfbnZBhEp/?img_index=1' target='_blank' rel='noopener'> CLICK LINK </a>" 
+            />
+            <figcaption>
+              Super Poster Display
+            </figcaption>  
+        </figure>
+    </div>
+      <p class="description"> Fanart for the Superman movie by James Gunn. Plotter printed. 2024. <br><a href='https://www.instagram.com/p/DMBfbnZBhEp/?img_index=1' target='_blank' rel='noopener'><strong> CLICK LINK </strong></a></p> 
+    </section>
+
+<!--________^ Portfolio Portfolio Cards ^________-->
+<!--_________________^ PORTFOLIO ITEMS HERE ^_________________-->
+</div>
+</details> <!-- PRODUCT DESIGN DETAILS -->
+
+
+<h2 class="year">Marketing</h2>
+<details>
+  <summary> </summary>
+    <div class="workRow"> <!--________v Portfolio Portfolio Cards v________-->
+
+      <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+        <h2 class="projectTitle">Envisioned Events by Suzette</h2>    <!-- projectSection Title-->
+    <div class="featured-item-section">
+        <figure>
+            <img src="james-website-photos/marketing/ees-llc/1.webp" class="lightbox-trigger" tabindex="0" role="button"
+            alt="Marketing Add" style="height:100%; width: 100%;"  
+            data-images='[{"type":"image","src":"james-website-photos/marketing/ees-llc/1.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/2.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/3.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/4.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/5.webp"}]'
+            data-caption="<strong>Suzette's Social Media Ads</strong><br> This is the marketing work I did in my spring Junior internship as a Social Media Marketing Intern for the Brooklyn based organization Envisioned Events by Suzette, Etiquette Speaks, and Envisioned Travels. 2026.<br><a href='https://www.instagram.com/p/DWJhTJjDacE/?img_index=1' target='_blank' rel='noopener'> CLICK LINK </a>" 
+            /> 
+            <figcaption>
+              Envisioned Travels
+            </figcaption>
+          </figure>
+    
+        <figure>
+            <img src="james-website-photos/marketing/ees-llc/etiquette-1.webp" class="lightbox-trigger" tabindex="0" role="button"
+            alt="Marketing Add" style="height:100%; width: 100%;"  
+            data-images='[{"type":"image","src":"james-website-photos/marketing/ees-llc/etiquette-1.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/etiquette-2.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/etiquette-3.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/etiquette-4.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/etiquette-5.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/etiquette-6.webp"}]'
+            data-caption="<strong>Suzette's Social Media Ads</strong><br> This is the marketing work I did in my spring Junior internship as a Social Media Marketing Intern for the Brooklyn based organization Envisioned Events by Suzette, Etiquette Speaks, and Envisioned Travels. 2026.<br><a href='https://www.instagram.com/p/DWJhTJjDacE/?img_index=1' target='_blank' rel='noopener'> CLICK LINK </a>" 
+              />
+              <figcaption>
+                Etiquette Speaks
+              </figcaption>
+          </figure>
+    
+          <figure>
+            <img src="james-website-photos/marketing/ees-llc/events-1.webp" class="lightbox-trigger" tabindex="0" role="button"
+            alt="Marketing Add" style="height:100%; width: 100%;"  
+            data-images='[{"type":"image","src":"james-website-photos/marketing/ees-llc/events-1.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/events-2.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/events-3.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/events-4.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/events-5.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/events-6.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/events-7.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/events-8.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/events-9.webp"}]'
+            data-caption="<strong>Suzette's Social Media Ads</strong><br> This is the marketing work I did in my spring Junior internship as a Social Media Marketing Intern for the Brooklyn based organization Envisioned Events by Suzette, Etiquette Speaks, and Envisioned Travels. 2026.<br><a href='https://www.instagram.com/p/DWJhTJjDacE/?img_index=1' target='_blank' rel='noopener'> CLICK LINK </a>" 
+              />
+              <figcaption>
+                Envisioned Events
+              </figcaption>
+          </figure>
+    
+          <figure>
+            <img src="james-website-photos/marketing/ees-llc/wedding-1.webp" class="lightbox-trigger" tabindex="0" role="button"
+            alt="Marketing Add" style="height:100%; width: 100%;"  
+            data-images='[{"type":"image","src":"james-website-photos/marketing/ees-llc/wedding-1.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/wedding-2.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/wedding-3.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/wedding-4.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/wedding-5.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/wedding-6.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/wedding-7.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/wedding-8.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/wedding-9.webp"},
+            {"type":"image","src":"james-website-photos/marketing/ees-llc/wedding-10.webp"}]'
+            data-caption="<strong>Suzette's Social Media Ads</strong><br> This is the marketing work I did in my spring Junior internship as a Social Media Marketing Intern for the Brooklyn based organization Envisioned Events by Suzette, Etiquette Speaks, and Envisioned Travels. 2026.<br><a href='https://www.instagram.com/p/DWJhTJjDacE/?img_index=1' target='_blank' rel='noopener'> CLICK LINK </a>" 
+              />
+              <figcaption>
+                Wedding Planning
+              </figcaption>
+          </figure>
+    </div>
+        <p class="description">This is the marketing work I did in my spring Junior internship as a Social Media Marketing Intern for the Brooklyn based organization Envisioned Events by Suzette, Etiquette Speaks, and Envisioned Travels. 2026.<br><a href='https://www.instagram.com/p/DWJhTJjDacE/?img_index=1' target='_blank' rel='noopener'><strong> CLICK LINK </strong></a></p> 
+    </section>
+
+    <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+      <h2 class="projectTitle">Project Look</h2>    <!-- projectSection Title (youtbe video here)-->
+      <div class="featured-item-section-video">
+          <figure class="portfolio-item-video">
+          <img src="https://img.youtube.com/vi/9WbIgzPXhu8/maxresdefault.jpg" class="lightbox-trigger" tabindex="0" role="button"
+          alt="Project Look"
+          data-youtube="9WbIgzPXhu8"
+          data-caption="<strong>Project Look Promo Video</strong><br> Over my summer internship of 2025 I filmed and edited a series of promotional videos for the Palo Alto Art Center, bolstering the awarness of many of the city's artists.<br> This video is the promotional video for the Project Look program which lets K-5th grade students from local schools take tours through the PAACF exhibitions. This video calls for Docent volunteers to guide the children and foster creativity. 2025. <br><a href='https://www.paloalto.gov/Departments/Community-Services/Arts-Sciences/Palo-Alto-Art-Center/Volunteer/School-Tour-Docents' target='_blank' rel='noopener'> CLICK LINK </a>"
+          >
+          <figcaption>
+            Project Look
+          </figcaption>           
+          </figure>
+      </div>
+          <p class="description">Over my summer internship of 2025 I filmed and edited a series of promotional videos for the Palo Alto Art Center, bolstering the awarness of many of the city's artists. 2025.<br><a href='https://www.paloalto.gov/Departments/Community-Services/Arts-Sciences/Palo-Alto-Art-Center/Volunteer/School-Tour-Docents' target='_blank' rel='noopener'><strong> CLICK LINK </strong></a></p>
+    </section>    
+
+    <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+      <h2 class="projectTitle">3 Exhibition Artists, 2025 PAACF Instagram Videos</h2>    <!-- projectSection Title (youtbe video here)-->
+      <div class="featured-item-section-video">
+          <figure class="portfolio-item-video">
+          <img src="https://img.youtube.com/vi/sbmAD3LfJRo/maxresdefault.jpg" class="lightbox-trigger" tabindex="0" role="button"
+          alt="Project Look"
+          data-youtube="sbmAD3LfJRo"
+          data-caption="<strong>3 Exhibition Artists, 2025 PAACF Instagram Videos</strong><br> This is a promotional video I filmed and edited for 3 Forming Function ceramic artists at my local Palo Alto art center. My internship tasked me with this kind of work to help spread the love of art and design through our community. 2025.<br><a href='https://www.instagram.com/p/DNYo7QxB8fR/?hl=en' target='_blank' rel='noopener'> CLICK LINK </a>"
+          >
+          <figcaption>
+            2025 PAACF Instagram Videos
+          </figcaption>           
+          </figure>
+      </div>
+          <p class="description">This is a promotional video I filmed and edited for 3 Forming Function ceramic artists at my local Palo Alto art center. My internship tasked me with this kind of work to help spread the love of art and design through our community. 2025.<br><a href='https://www.instagram.com/p/DNYo7QxB8fR/?hl=en' target='_blank' rel='noopener'><strong> CLICK LINK </strong></a></p>
+    </section>
+
+    <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+      <h2 class="projectTitle">Forming Function Artists, 2025 PAACF Instagram Videos</h2>    <!-- projectSection Title (youtbe video here)-->
+      <div class="featured-item-section-video">
+          <figure class="portfolio-item-video">
+          <img src="https://img.youtube.com/vi/w_U2AH3gyAE/maxresdefault.jpg" class="lightbox-trigger" tabindex="0" role="button"
+          alt="Project Look"
+          data-images='[{"type":"youtube","src":"w_U2AH3gyAE"},
+          {"type":"youtube","src":"QTeC5K7gqIc"},
+          {"type":"youtube","src":"b8RxiirN7ak"}]'
+          data-caption="<strong>Forming Function Artists, 2025 PAACF Instagram Videos</strong><br> The 2025 summer exhibition of Forming Functions showcased the work of many Palo Alto artists at the PAACF to honor the creative culture of Silicon Valley.<br>I was incharge of videography, editing, and working with the foundation's directors to compose the videos for instagram advertising of the event and it's art pieces.<br>The artists include Jan Schachter, Salley Jackson, and Edward Paas. 2025."
+          >
+          <figcaption>
+            Forming Function Artists
+          </figcaption>           
+          </figure>
+      </div>
+          <p class="description">The 2025 summer exhibition of Forming Functions showcased the work of many Palo Alto artists at the PAACF to honor the creative culture of Silicon Valley.<br>I was incharge of videography, editing, and working with the foundation's directors to compose the videos for instagram advertising of the event and it's art pieces.<br>The artists include Jan Schachter, Salley Jackson, and Edward Paas. 2025.</p>
+    </section>
+
+    <section>
+      <h2 class="projectTitle">2025 Buttons PAACF</h2>    <!-- projectSection Title-->
+  <div class="featured-item-section">
+      <figure>
+      <img src="james-website-photos/marketing/2025-paacf/buttons-1.webp" class="lightbox-trigger" tabindex="0" role="button"
+      alt="Buttons" style="height:100%; width: 100%;"  
+      data-images='[{"type":"image","src":"james-website-photos/marketing/2025-paacf/buttons-1.webp"},
+      {"type":"image","src":"james-website-photos/marketing/2025-paacf/buttons-2.webp"}]'
+      data-caption="<strong>2025 Buttons PAACF</strong><br> These were buttons I designed and ordered for manufacturing in my 2025 summer internship. They were well crafted from Aluminium and handed out to all of my coworkers and visitors. 2025." 
+      />
+      <figcaption>
+        2025 Buttons PAACF
+      </figcaption>        
+      </figure>
+
+      <figure>
+      <img src="james-website-photos/marketing/2025-paacf/buttons-3.webp" class="lightbox-trigger" tabindex="0" role="button"
+      alt="Buttons" style="height:100%; width: 100%;"  
+      data-images='[{"type":"image","src":"james-website-photos/marketing/2025-paacf/buttons-3.webp"},
+      {"type":"image","src":"james-website-photos/marketing/2025-paacf/buttons-4.webp"}]'
+      data-caption="<strong>2025 Buttons PAACF</strong><br> These were buttons I designed and ordered for manufacturing in my 2025 summer internship. They were well crafted from Aluminium and handed out to all of my coworkers and visitors. 2025." 
+      />
+      <figcaption>
+        2025 Buttons PAACF
+      </figcaption>        
+      </figure>
+
+      <figure>
+      <img src="james-website-photos/marketing/2025-paacf/buttons-5.webp" class="lightbox-trigger" tabindex="0" role="button"
+      alt="Buttons" style="height:100%; width: 100%;"  
+      data-images='[{"type":"image","src":"james-website-photos/marketing/2025-paacf/buttons-5.webp"},
+      {"type":"image","src":"james-website-photos/marketing/2025-paacf/buttons-6.webp"}]'
+      data-caption="<strong>2025 Buttons PAACF</strong><br> These were buttons I designed and ordered for manufacturing in my 2025 summer internship. They were well crafted from Aluminium and handed out to all of my coworkers and visitors. 2025." 
+      />
+      <figcaption>
+        2025 Buttons PAACF
+      </figcaption>        
+      </figure>
+
+      <figure>
+      <img src="james-website-photos/marketing/2025-paacf/buttons-7.webp" class="lightbox-trigger" tabindex="0" role="button"
+      alt="Buttons" style="height:100%; width: 100%;"  
+      data-images='[{"type":"image","src":"james-website-photos/marketing/2025-paacf/buttons-7.webp"}]'
+      data-caption="<strong>2025 Buttons PAACF</strong><br> These were buttons I designed and ordered for manufacturing in my 2025 summer internship. They were well crafted from Aluminium and handed out to all of my coworkers and visitors. 2025." 
+      />
+      <figcaption>
+        2025 Buttons PAACF
+      </figcaption>        
+      </figure>
+  </div>
+
+      <p class="description">These were buttons I designed and ordered for manufacturing in my 2025 summer internship. They were well crafted from Aluminium and handed out to all of my coworkers and visitors. 2025.</p>
+  </section>
+
+<!--________^ Portfolio Cards ^________-->
+<!--_________________^ PORTFOLIO ITEMS HERE ^_________________-->
+</div>
+</details>  <!-- MARKETING DETAILS -->
+
+
+  <h2 class="year">Motion Graphics</h2>
+  <details>
+    <summary> </summary>
+  <div class="workRow">
+
+    <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+      <h2 class="projectTitle">TYPOGRAPHY MOTION GRAPHIC</h2>    <!-- projectSection Title (youtbe video here)-->
+      <div class="featured-item-section-video">
+          <figure class="portfolio-item-video">
+          <img src="https://img.youtube.com/vi/aqkhn1hJqeo/maxresdefault.jpg" class="lightbox-trigger" tabindex="0" role="button"
+          alt="Motion Graphic"
+          data-images='[{"type":"youtube","src":"aqkhn1hJqeo"}]' 
+          data-caption="<strong>TYPOGRAPHY MOTION GRAPHIC</strong><br>This is my After Effects Motion Graphic project which I created to give words character. I utilized sound and timing to make a fun but practical display of Text and animation. I discovered my affinity for motion graphics through this video. 2025."
+          >
+          <figcaption>
+            TYPOGRAPHY MOTION GRAPHIC
+          </figcaption>           
+          </figure>
+      </div>
+          <p class="description">This is my After Effects Motion Graphic project which I created to give words character. I utilized sound and timing to make a fun but practical display of Text and animation. I discovered my affinity for motion graphics through this video. 2025.</p>
+    </section>
+
+    <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+      <h2 class="projectTitle">Spider Man 2 (2004) Type Motion Graphic.</h2>    <!-- projectSection Title (youtbe video here)-->
+      <div class="featured-item-section-video">
+          <figure class="portfolio-item-video">
+          <img src="https://img.youtube.com/vi/AMyelYe3A8I/maxresdefault.jpg" class="lightbox-trigger" tabindex="0" role="button"
+          alt="Spider-Man Motion Graphic"
+          data-images='[{"type":"youtube","src":"AMyelYe3A8I"}]' 
+          data-caption="<strong>Spider Man 2 (2004) Type Motion Graphic.</strong><br> This is my work from 2025 in RISD Typography-3. I was assigned to work on any audio clip that would be viewed exclusively through type text and I used Aftereffects to achieve this."
+          >
+          <figcaption>
+            Type Motion Graphic.
+          </figcaption>           
+          </figure>
+      </div>
+          <p class="description">This is my work from 2025 in RISD Typography-3. I was assigned to work on any audio clip that would be viewed exclusively through type text and I used Aftereffects to achieve this.</p>
+    </section>
+
+    <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+      <h2 class="projectTitle">Saffron, the Mysterious Colour</h2>    <!-- projectSection Title (youtbe video here)-->
+      <div class="featured-item-section-video">
+          <figure class="portfolio-item-video">
+          <img src="https://img.youtube.com/vi/SNe8uAb50FM/maxresdefault.jpg" class="lightbox-trigger" tabindex="0" role="button"
+          alt="Saffron Motion Graphic"
+          data-images='[{"type":"youtube","src":"SNe8uAb50FM"}]'
+          data-caption="<strong>Saffron, the Mysterious Colour</strong><br> After Effects video of the history and science behind the color Saffron. 2025."
+          >
+          <figcaption>
+            Saffron, the Mysterious Colour
+          </figcaption>           
+          </figure>
+      </div>
+          <p class="description">After Effects video of the history and science behind the color Saffron. 2025.</p>
+    </section>
+
+    <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+      <h2 class="projectTitle">Barksketball</h2>    <!-- projectSection Title (youtbe video here)-->
+      <div class="featured-item-section-video">
+          <figure class="portfolio-item-video">
+          <img src="james-website-photos/motion-graphics/dog-dunk.webp" class="lightbox-trigger" tabindex="0" role="button"
+          alt="Barksketball Gif"
+          data-images='[{"type":"image","src":"james-website-photos/motion-graphics/dog-dunk.webp"}]' 
+          data-caption="<strong>Barksketball</strong><br> In an improvised group project with 3 people, I was tasked with making a motion graphic for our sports/pet product using the only 2 colors a dog could perceive. I specialize in hand drawn GIFs. 2025."
+          >
+          <figcaption>
+            Barksketball
+          </figcaption>           
+          </figure>
+      </div>
+          <p class="description">In an improvised group project with 3 people, I was tasked with making a motion graphic for our sports/pet product using the only 2 colors a dog could perceive. I specialize in hand drawn GIFs. 2025.</p>
+    </section>
+
+    <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+      <h2 class="projectTitle">Growing Up</h2>    <!-- projectSection Title (youtbe video here)-->
+      <div class="featured-item-section-video">
+          <figure class="portfolio-item-video">
+          <img src="james-website-photos/motion-graphics/growth.webp" class="lightbox-trigger" tabindex="0" role="button"
+          alt="Growing Up"
+          data-images='[{"type":"image","src":"james-website-photos/motion-graphics/growth.webp"}]' 
+          data-caption="<strong>Growing Up</strong><br>Motion graphic animation to promote healthy child care in America. After Effects. 2025."
+          >
+          <figcaption>
+            Growing Up
+          </figcaption>           
+          </figure>
+      </div>
+          <p class="description">Motion graphic animation to promote healthy child care in America. After Effects. 2025.</p>
+    </section>
+    
+    <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+      <h2 class="projectTitle">DO NOT TOUCH</h2>    <!-- projectSection Title (youtbe video here)-->
+      <div class="featured-item-section-video">
+          <figure class="portfolio-item-video">
+          <img src="james-website-photos/motion-graphics/spiker.webp" class="lightbox-trigger" tabindex="0" role="button"
+          alt="Do not touch"
+          data-images='[{"type":"image","src":"james-website-photos/motion-graphics/spiker.webp"}]' 
+          data-caption="<strong>DO NOT TOUCH</strong><br> Motion graphic animation to characterize cactus as a concept. After Effects. 2025."
+          >
+          <figcaption>
+            DO NOT TOUCH
+          </figcaption>           
+          </figure>
+      </div>
+          <p class="description">Motion graphic animation to characterize cactus as a concept. After Effects. 2025.</p>
+    </section>
+       
+  </div>
+  </details> <!-- MOTION GRAPHICS DETAILS -->
+
+
+</main><!-- page content -->
+<footer>
+  <h2>CONTACT ME</h2>
+  <ul id="contactMe">
+    <li><a href="https://www.linkedin.com/in/james-kim-6823172b4/" target="_blank"><strong>Linkedin</strong>:  james-kim-6823172b4</a></li>
+    <li><a href="https://www.youtube.com/@jameskim966" target="_blank"><strong>Youtube</strong>:  @jameskim966</a></li>
+    <li><a href="https://github.com/creatureO" target="_blank"><strong>GitHub</strong>:  creatureO</a></li>
+    <li><a href="https://globalcomix.com/a/kimbro-comics" target="_blank"><strong>GlobalComix</strong>:  KimbroComics</a></li>
+    <li><a href="https://www.instagram.com/jameskim460/" target="_blank"><strong>Instagram</strong>:   Jameskim460</a></li>
+  </ul>
+  <img src="./home-page-images/kimbro-logo.svg" alt="Kimbro logo" style="height:120px;width:120px;margin: 0px; transform: scale(1);" class="mainLogo">
+</footer>
+<div class="screenCompatibleFiller"></div><!--for phone pages that are too tall, use this-->
+<div style="position:relative;"> <p style="font-size: 0.5em; position: absolute; bottom:20px; left:4vh; opacity: 50%;">Edited November 16, 2026, 5:30PM</p>  </div><!-- Visible text blob of edits -->
+</body>
+</html>

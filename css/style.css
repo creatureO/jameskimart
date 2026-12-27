@@ -1,0 +1,1362 @@
+@font-face {
+  src: url('fonts/unageo/variable/Unageo[wght,ital].ttf') format("truetype");
+  font-family: 'Unageo';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  }
+
+@font-face {
+  src: url('fonts/fruityKiwi/Fruity\ Kiwi.otf') format("opentype");
+  font-family: 'fruityKiwi';
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+  /* Change font for the entire webpage */
+html, body {
+  font-family: 'Unageo', sans-serif;
+  margin: 0px;
+  background-color: rgb(255, 255, 255);
+}
+
+/* HOMEPAGE STICKY HEADER STUFF ________________________________________________________________________________________________________________________________________________ */
+.mainLogo {
+margin-right: 0px;
+margin-left:35px;
+/* margin: 0px;             Removes default list spacing */
+}
+
+
+header{
+z-index: 10;       /* stays above the hero image and page content while scrolling */
+}
+
+#anchorTitle{
+display:flex;
+justify-content: space-between; /* Pushes items to touch outer edges */
+background-color: rgb(255, 255, 255); /* solid background so content scrolling underneath doesn't show through */
+padding: 0px;
+align-items: center;
+
+flex-wrap: nowrap;
+overflow-x: hidden;
+}
+ 
+/* Change font for specific headings */
+h1{
+font-family:'fruityKiwi', sans-serif;
+font-weight: 900;  
+font-size: 2em;
+margin: 0px;        
+white-space: nowrap; /* this makes sure stuff never breaks into 2 lines*/
+/*background-color:rgb(255, 255, 255)*/
+}
+
+#subTitle{
+padding-top: 0px;
+padding-bottom:0px;
+font-weight:lighter;
+white-space: nowrap; /* this makes sure stuff never breaks into 2 lines*/
+}
+
+  #clickToOpen{
+    display:none;
+  }
+
+  .hamburgerMenu{
+    display:none;
+  }
+  
+  .hamburgerMenuClose{
+    display:none;
+  }
+
+  nav{
+  z-index: 100;       /* stays above the hero image and page content while scrolling */
+  position: sticky;
+  top: 0;
+  display:block;
+  max-width:100vw;
+  height: fit-content;
+  background-color: rgb(220, 220, 220);
+  overflow:hidden;
+  padding:0px;
+  }
+
+  nav ul{
+    display: flex;
+    list-style: none;
+    white-space: wrap;    
+    width:100vw;
+    font-size: 1.25em;
+    align-items: center;
+    padding:0px;
+    margin:0px;
+    overflow-x: auto;
+  }
+  
+  nav li{
+    display:block;
+    white-space:nowrap;
+    border-right:solid 1px black;
+    padding:0px;
+  }
+  
+  nav li:last-child{
+      border-right:none;
+  }
+  
+  nav li a{
+    display:block;
+    height: fit-content;       /* stretches to fill the li's full height, including the padding area */
+    padding: 1vh 50px;   /*top, right, bottom, and left*/
+  }
+  
+  
+  nav li a:hover{
+    font-weight: 900;
+    background-color:rgb(200, 200, 200)
+    }
+
+/* HOMEPAGE STICKY HEADER STUFF */
+
+main {
+  position: relative;   /* this is the anchor point the gif locks onto */
+  max-width:100vw;
+}
+
+/* LOBBY IMAGES or VIDEOS ________________________________________________________________________________________________________________________________________________ */
+.lobby-image-home {
+position: relative;
+width: 100%;
+height: 40vw;      /* same height you already have */
+overflow: hidden;   /* crops whatever spills outside the box */
+display:block;
+}
+
+.lobby-image-home video {
+display: block;   /* removes inline-element whitespace quirks */
+width: 100%;
+height: 100%;
+object-fit: cover;
+object-position: center;
+}
+
+.lobby-image-home iframe {
+position: absolute;
+top: 50%;
+left: 50%;
+width: 100vw;
+height: 56.25vw;
+min-width: 177.78vh;
+min-height: 100%;
+transform: translate(-50%, -50%);
+border: none;
+pointer-events: none;
+}
+
+.lobby-image {
+position: relative;
+width: 100%;
+height: 100%;      /* same height you already have */
+overflow: hidden;   /* crops whatever spills outside the box */
+display:flex;
+align-items: center;
+}
+
+.lobby-video {
+    display:flex;
+    align-content: center;
+    margin-right: 2vw;
+    margin-left: 4vw;
+    margin-top: 2vw;
+    margin-bottom: 0px;
+    flex-shrink: 0;     
+    overflow-x: hidden;       
+    overflow-y: hidden;
+  }
+  
+  .lobby-video iframe {
+    width: 500px;
+    height: 300px;
+    border: none;
+    padding-left:0px;
+  }
+/* LOBBY IMAGES or VIDEOS */
+
+/* Categorization ________________________________________________________________________________________________________________________________________________ */  
+  .videoImageRotate{
+    animation: spin 2s linear infinite;
+    transform-origin: center; /* or "top center" if you want it to wave like a flag/pendant hanging from the top */
+    max-height: 300px;
+    max-width:fit-content;
+    align-self:center ;
+  }
+
+  @keyframes spin {
+    0%   { transform: rotate(0deg); }
+    25%  { transform: rotate(15deg); }
+    75%  { transform: rotate(-15deg); }
+    100% { transform: rotate(0deg); }
+  }
+
+#sectionName{
+    font-weight: 100;
+    white-space: nowrap; /* this makes sure stuff never breaks into 2 lines*/
+    padding: 2vw;
+    padding-left: 10vw;
+    font-size: 4vw;
+}
+
+/* homepage image or video */
+hr{
+  border: none;
+  height: 1px; /* Adjust thickness as needed */
+  background-color: #000000; /* Pure black */
+  width: 100%; /* Spans the full width */
+  margin: 0px; /* Space above and below the bar */
+}
+
+.year{
+  font-weight: 100;
+  margin: 0px;
+  padding: 0.5em 4vw;
+  background-color: rgb(220, 220, 220);
+  overflow-x: hidden; /* Stops horizontal side-scrolling */
+  pointer-events: none; /* Keeps text from blocking the details */
+}
+
+.subCategory{ /*so far only used in Programming.html*/
+  margin:0px;
+  padding-left:4vw;
+  padding-top:2vw;
+  font-weight: 100;
+  background-color: rgb(220, 220, 220);
+}
+
+.about{
+  background: rgb(220, 220, 220);
+  margin: 0px;
+  padding: 1vw 4vw;
+  }
+  
+  #description{
+  line-height: 30px;
+  padding:2vw 4vw;
+  font-size: 1.25em;
+  max-width: 35%;
+  word-spacing: 5px;
+  }
+/* Categorization */
+
+/* Some Text Stuff ________________________________________________________________________________________________________________________________________________ */
+  p{
+    font-size: 1.25em;
+  }
+/* Some Text Stuff */
+
+/*THIS IS WEHRE YOU PUT YOUR HOME PAGE SHOWS OFF WORK ________________________________________________________________________________________________________________________________________________ */
+/*_____________________v PORTFOLIO ITEMS HERE v______________________*/
+.workRow{
+  display: flex;
+  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Creates 3 equal columns */
+  place-items: center;
+  column-gap: 4vw;
+  row-gap:4vw;
+  padding: 2vw 4vw;
+  overflow-x: hidden;   
+  overflow-y: hidden;    
+  white-space: nowrap;
+  background-color: white;
+  /*_____________________ SCROLL WHEEL color settings______________________*/
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: rgb(220,220,220) rgb(255, 255, 255, 0%);
+}
+
+/*_____________________v SCROLL WHEEL v______________________*/
+.workRow::-webkit-scrollbar {
+  height: 12px;
+}
+
+.workRow::-webkit-scrollbar-track {
+  background: rgb(220, 220, 220);
+  border-radius: 10px;
+}
+
+.workRow::-webkit-scrollbar-thumb {
+  background: black;
+  border-radius: 10px;
+}
+
+.workRow::-webkit-scrollbar-thumb:hover {
+  background: rgb(60, 60, 60);
+}
+/*_____________________^ SCROLL WHEEL ^______________________*/
+
+/*_____________________V SCROLL BUTTON V______________________*/
+.work-row-wrapper {
+  position: relative;   /* this is the key line — it anchors the buttons below */
+}
+
+.work-row-wrapper .workRow{
+  display:flex;
+  flex-direction: row;
+  overflow-x: auto;
+  column-gap:0px;
+  padding-left:0vw;
+  padding-right:0vw;
+  padding-top:0vw;
+  padding-bottom:2vw;
+}
+
+.scroll-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);   /* centers vertically regardless of row height */
+  background: rgb(220, 220, 220);
+  color: black;
+  border: none;
+  font-size: 2rem;
+  padding: 10px 0.75vw;
+  cursor: pointer;
+  z-index: 10;                    /* keeps buttons above the images, not hidden behind them */
+  border-radius: 0%;
+  opacity: 0.75;
+  height:100%;
+}
+
+.scroll-btn:hover {
+  opacity: 1;
+}
+
+.scroll-left {
+  left: 0px;
+}
+
+.scroll-right {
+  right: 0px;
+}
+/*_____________________^ SCROLL BUTTON ^______________________*/
+/*Collapsible Button Stuff */
+details{
+  background: rgb(220, 220, 220);
+  border-bottom: 1px solid black;
+  border-radius: 0px;
+  padding: 0vw;
+  max-width: 100%;
+}
+
+/* Clickable heading styling */
+details summary {
+  cursor: pointer;
+  outline: none;
+  margin-top: -3.4em;
+  padding-top: 4em;
+  padding-left: 4vw;
+  padding-bottom: 1vw;
+}
+
+/* Optional hover state */
+details summary:hover {
+  font-weight:bold;
+      /* 1. Define the gradient with a steep angle */
+      background: linear-gradient(0deg, rgb(160,160,160), white, rgb(160,160,160), white);
+      /* 2. Scale up the background so parts of it are hidden */
+      background-size: 400% 400%;
+      /* 3. Apply an infinite, smooth loop animation */
+      animation: gradientShift 1s ease-out;
+}
+
+/* Styling applied ONLY when the block is expanded */
+details[open] {
+  border-bottom: 1px solid black;
+}
+
+details .content {
+  padding-top: 0.5vw;
+  margin-top: 0.5vw;
+}
+
+/*summary animation*/
+summary {
+  list-style: none;        /* removes default marker in Firefox/most browsers */
+  cursor: pointer;
+}
+
+summary::-webkit-details-marker {
+  display: none;            /* removes default marker specifically in Chrome/Safari */
+}
+
+summary::before {
+  content: ">";              /* your custom arrow/pointer character */
+  font-size: xx-large;
+  display: inline-block;
+  margin-right: 0.5vw;
+  margin-bottom: 0.5vw;
+  transition: transform 0.5s ease;
+}
+
+details[open] summary::before {
+  transform: rotate(90deg);  /* rotates ▶ to point downward when expanded */
+}
+
+/*Animated Gradient Option*/
+
+/* 4. Shift the background positions to reveal different colors */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 100%;
+  }
+  100% {
+    background-position: 100% 0%;
+  }
+}
+/*Animated Gradient Option*/
+/*Collapsible Button Stuff */
+
+section{
+  display: flex;
+  flex-direction: column;
+  padding: 0.5vw;
+  background: rgb(220, 220, 220, 0.5);
+  height:100%;
+  width:100%;
+}
+
+.projectTitle{
+font-weight: 100;
+white-space: wrap;
+margin-left: 1em;
+margin-right: 1em;
+margin-top: 0.5em;
+margin-bottom: 1em;
+}
+
+.featured-item-section{
+  display: flex;
+  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Creates 3 equal columns */
+  gap: 5px;                            /* Adds spacing between items */
+  width: 100%;
+}
+
+.featured-item-section img{
+  width: 100%;                          /* Forces image to fill cell width */
+  object-fit: cover;                    /* Crops nicely without stretching */
+  aspect-ratio: 1 / 1; /* Makes the height always match the shrinking width */
+}
+
+/*___V VIDEO SECTION V___*/
+.featured-item-section-video{
+  display: flex;
+  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr); 
+  width: 100%;
+}
+
+.featured-item-section-video img{
+  width: 100%;                         
+  object-fit: cover;                   
+  aspect-ratio: 1 / 1; 
+}
+/*___^ VIDEO SECION ^___*/
+
+
+
+figure{
+  width: 100%;
+  height: 15vw;
+  position: relative;   /* this line is the key to letting the overlay work on each grid image */
+  overflow: hidden;
+  border: 0.5px solid black;
+  aspect-ratio: 1 / 1; /* Makes the height always match the shrinking width */
+  margin:0px; /* VERY imporatnt to avoid default spacing */
+}
+
+figure img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/*___V VIDEO ITEM V___*/
+/* Specifically for Single Videos instead of grid (started working on this in the marketing page)*/
+.portfolio-item-video{
+  display:flex;
+  width: 100%;
+  height: 30vw;
+  border: 0.5px solid black;
+  aspect-ratio: 1 / 1; /* Makes the height always match the shrinking width */
+  position: relative;   /* this is the missing piece — anchors the overlay here specifically */
+  overflow: hidden;
+}
+
+.portfolio-item-video img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.description{
+  max-width: 65%;
+  white-space: wrap;
+  font-size: 1.25em;
+  margin: 1em;
+}
+/*___^ VIDEO ITEM ^___*/
+
+figcaption {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0);   /* fully transparent by default */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;                      /* invisible until hovered */
+  transition: all 0.3s ease;       /* smooth fade in/out */
+  pointer-events: none;   /* lets clicks pass through to the image underneath */
+
+  color: black;
+  font-size: 1.4rem;
+  text-align: center;
+  font-weight: 100;
+}
+
+figure:hover figcaption{
+  background: rgba(255, 255, 255, 0.8);  /* darkens on hover */
+  opacity: 1;
+  width: 100%;
+  height: 100%;
+}
+
+.portfolio-item-video:hover figcaption{
+  background: rgba(255, 255, 255, 0.8);  /* darkens on hover */
+  opacity: 1;
+  width: 100%;
+  height: 100%;
+}
+
+.program-thumbnail:hover figcaption{
+  background: rgba(255, 255, 255, 0.8);  /* darkens on hover */
+  opacity: 1;
+  width: 100%;
+  height: 100%;
+}
+
+/*For Homepage*/  
+  .portfolio-item-home:hover figcaption {
+  background: rgba(255, 255, 255, 0.75);  /* darkens on hover */
+  opacity: 1;
+  font-size:2rem;
+  }
+
+/*______^ PORTFOLIO ITEMS HERE ^______*/
+/*THIS IS WEHRE YOU PUT YOUR HOME PAGE SHOWS OFF WORK */
+
+/*CLICKABLE IMAGES FUNCTION, Lightboxes ________________________________________________________________________________________________________________________________________________ */
+dialog{
+  z-index: 8000;
+}
+
+dialog:not([open]) { display: none; } /* fallback for old browsers */
+
+.hidden { display: none; }
+
+#lightbox {
+  /* Only the open state is displayed; the browser handles closed */
+  border: none;
+  padding: 0;
+  background: transparent;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100vh;
+  max-height: 100dvh;
+}
+
+#lightbox[open] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#lightbox::backdrop {
+  background: rgba(255, 255, 255, 0.90);
+}
+
+#lightbox-media img,
+#lightbox-media video {
+  display: block;
+  max-height: 85vh;
+  max-width: 60vw;
+  object-fit: contain;
+}
+
+#lightbox-media iframe {
+  display: block;
+  border: 0;
+  width: 64vw;
+  max-width: 100%;
+  height: 36vw; /* VERY IMPORTANT TO SIZE YOUTUBE FRAME */
+}
+
+#lightbox-content {
+  border: none;
+  display:flex;
+  gap: 2em;
+  padding: 0vw 10vw;
+  max-width: 100%;
+  max-height: 100%;
+  align-items: center;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+#lightbox-caption {
+  color: black;
+  font-size: 2vh;
+  max-width: 400px;
+  line-height: 2em;
+}
+
+#lightbox-caption strong{/*title line*/
+  font-size: 1.5em;
+  line-height: 1em;
+}
+
+
+#lightbox-caption a{
+  text-decoration: none;
+  line-height: 100px;
+  font-size: 2.5vh;
+  font-weight: bold;
+  transform-origin: center;
+  transition: text-decoration 0.5s ease, font-size 0.5s ease;
+}
+
+#lightbox-caption:hover a{
+  text-decoration: underline;
+  font-weight: bold;
+  font-size: 2.75vh;
+}
+
+#lightbox-close {
+  position: absolute;
+  top: 5.5vh;
+  right: 6vw;
+  color: #ffffff;
+  font-size: 2vh;
+  transform: scale(2);
+  cursor: pointer;
+  border: 0.5px solid #000000;
+  padding-left: 10px;
+  padding-right: 10px;
+  background-color: #000000;
+  transition: transform 0.5s ease, background-color 0.5s ease, border-radius 0.5s ease, color 0.5s ease;
+  z-index: 75;
+}
+
+#lightbox-close:hover {
+  color: #000000;
+  background-color: #ffffff;
+  transform: scale(4);
+  border: 0.5px solid #000000;
+  border-radius: 5px;
+}
+
+.gapMaker{
+  height: 20px; /* Adjust thickness as needed */
+  background-color: rgba(255, 255, 255, 0.0);
+  width: 100%; /* Spans the full width */
+  margin: 0px; /* Space above and below the bar */
+}
+
+#lightbox-prev, #lightbox-next { /*cilckable arrows for multi stack*/
+  position: absolute;
+  top: 45vh;
+  color: black;
+  border:none;
+  font-size: 5rem;
+  cursor: pointer;
+  padding: 1.5vw;
+  height: fit-content;
+  transform: scale(0.75,1);
+  user-select: none; /* prevents the arrow text from being selected/highlighted on click */
+  transition: transform 0.5s ease;
+  background: none;
+  z-index: 50;
+
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  }
+
+#lightbox-prev:hover, #lightbox-next:hover {
+  transform: scale(1,1.5);
+  background: none;
+}
+
+#lightbox-prev {
+  left: 1vw;
+}
+
+#lightbox-next {
+  right: 1vw;
+}
+/*CLICKABLE IMAGES FUNCTION, Lightboxes*/
+
+/*Animation scroll for Home ________________________________________________________________________________________________________________________________________________ */
+.marquee-wrapper {
+  overflow: hidden;
+  width: 100%;
+  }
+  
+  .marquee-track {
+  display: flex;
+  gap: 20px;
+  width: fit-content;
+  height:fit-content;
+  animation: scroll-left 20s linear infinite;
+  }
+  
+  @keyframes scroll-left {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-82%); }
+  }
+  
+  .marquee-wrapper:hover .marquee-track {
+  animation-play-state: paused;
+  }
+
+.workRowHome{
+display: flex;
+gap: 0px;                            /* Adds spacing between items */
+padding-left: 40px;
+padding-bottom: 0px;
+flex-shrink: 0;         /* stops items from shrinking to fit — this is the key line */
+overflow-x: auto;        /* Enables horizontal scrolling when content overflows */
+overflow-y: hidden;      /* Hides vertical scrolling */
+scroll-behavior: smooth;
+scrollbar-width: thin;
+scrollbar-color: rgb(220,220,220) rgb(220, 220, 220);
+}
+
+.workRowHome img{
+width: 100%;                          /* Forces image to fill cell width */
+height: 100%;                         /* Forces image to fill cell height */
+object-fit: cover;                    /* Crops nicely without stretching */
+}
+
+.portfolio-item-home{
+width:41vw;
+height: 40vh;
+overflow: hidden;
+position: relative;   /* anchors the overlay to this box specifically */
+overflow: hidden;
+border-right: 1vw solid rgb(220, 220, 220);
+border-left: none;
+border-top: none;
+border-bottom: none;
+/*border: 0.5px solid black;*/
+}
+
+.portfolio-item-home img{
+width: 100%;
+height: 100%;
+object-fit: cover;
+object-position: center;
+display: block;
+}
+/*^ animation scroll for Home ^*/
+
+/*FOOTER ________________________________________________________________________________________________________________________________________________ */
+footer{
+  padding: 4vw;
+  background-color: rgb(220, 220, 220); 
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  flex: 1; 
+  row-gap: 2vw;
+  overflow-x: hidden;
+  }
+  
+  footer h2{
+    padding: 0vw;
+    margin: 0px;
+    font-weight: bold;
+  }
+  
+  footer ul{
+    font-size: 1.25em;
+    list-style: none;
+    line-height: 28px;
+    max-width: max-content;
+    padding: 0px;
+    margin: 0px 0px;
+  }
+
+  footer li{
+    line-height: 50px;
+    padding:0px;
+    }
+
+  .screenCompatibleFiller{
+      height: 10vh;
+      background-color: rgb(220, 220, 220);
+  }
+/*FOOTER*/
+
+/*(Progarmming Design) Programming.HTML Main Project thumnail stuff ________________________________________________________________________________________________________________________________________________ */
+/*.program-thumbnail-background{
+  background-color: white;
+  display:flex;
+}*/
+
+.program-thumbnail{
+  width: 75%;
+  height: auto;
+  aspect-ratio: auto; /* Makes the height always match the shrinking width */
+  position:relative;
+  border: none;
+}
+
+.program-thumbnail img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/*.program-thumbnail-background .description{
+  width:25%;
+  padding:2vw;
+  margin:0px;
+}*/
+/*(Progarmming Design) Programming.HTML Main Project thumnail stuff*/
+
+/* Overlay GIF stuff ________________________________________________________________________________________________________________________________________________ */
+#gifOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;    /* lets clicks/hovers pass through to your actual content underneath */
+  z-index: 110;             /* above your regular content, but below the sticky header and lightbox */
+}
+/* Overlay GIF stuff */
+
+/* click animation ________________________________________________________________________________________________________________________________________________ */
+#click-layer {
+  position: fixed;
+  inset: 0;  /* covers just the visible screen */
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+  overflow: hidden;
+  pointer-events: none; /* never blocks clicks */
+}
+
+.splat {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 360px;
+  height: 360px;
+  will-change: transform;  /* moves it onto its own GPU layer */
+}
+
+.splat img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+/*click animation*/
+
+/*==========================================================
+MOBILE / TABLET OVERRIDES
+Everything above this point is untouched (desktop stays
+exactly as it was). These rules only kick in at narrower
+widths and just override the few properties that were
+causing content to spill past the edge of the screen.
+==========================================================*/
+@media (max-width: 900px) {
+
+/* LIGHTBOX STUFF ON PHONE ________________________________________________________________________________________________________________________________________________ */
+
+    dialog{ /*for the lightbox overlay*/
+    overflow-y: hidden;    /* Adds a scrollbar only when content overflows */
+    }
+
+    #lightbox[open] {
+      align-items: start;
+    }
+    
+    #lightbox-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+      place-items: center;
+      align-items: start;
+      align-content: start;
+      margin-top: 10vh;
+      padding: 1em;
+      column-gap: 2em;
+      max-width: 100%;
+      height: 78vh;
+    }
+    
+    #lightbox-media img,
+    #lightbox-media video {
+      display: block;
+      max-height: 85vh;
+      max-width: 100%;
+      object-fit: contain;
+    }
+    
+    #lightbox-media iframe {
+      position: static;
+      width: 100vw;
+      height: 50vh;
+    }
+    
+    #lightbox-caption {
+      max-width: 100%;
+      font-size: 1em;
+      line-height: 24px;
+      padding-bottom: 4em;
+    }
+
+    #lightbox-caption strong{/*title line*/
+      font-size: 1.25em;
+      line-height: 1em;
+    }
+
+    #lightbox-caption a{
+      font-size: 1em;
+    }
+
+    #lightbox-caption:hover a{
+      text-decoration: underline;
+      font-size: 1.5em;
+    }    
+
+    #lightbox-prev, #lightbox-next {
+      position: absolute;
+      top: 1vh;
+      width: 20vw;
+      padding: 0vw 10vw;
+      color: black;
+      font-size: 8vh;
+      cursor: pointer;
+      height: fit-content;
+      transform: scale(0.75, 1);
+      user-select: none;
+      transition: transform 0.5s ease;
+      background: none;
+      z-index: 50;
+      }
+    
+      #lightbox-prev:hover, #lightbox-next:hover {
+        transform: scale(0.75,1);
+        background:none;
+      }
+    
+      #lightbox-prev {
+        left: 0vw;
+      }
+      
+      #lightbox-next {
+        right: 40vw;
+      }
+
+    #lightbox-close {
+      top: 4vh;
+      right: 40px;
+      z-index: 50;
+      font-size: 2vh;
+      padding-top: 0.15em;
+      padding-bottom: 0.15em;
+    }
+/* LIGHTBOX STUFF ON PHONE */
+
+/* HOMEPAGE STICKY HEADER ON PHONE ________________________________________________________________________________________________________________________________________________ */    
+/* ======================================= */
+/* ======================================= */
+/* ======================================= */
+/* PHONE NAV BAR ITEMS BELLOW */
+/* ======================================= */
+/* ======================================= */
+/* ======================================= */  
+  header{
+  position:static;
+  }
+
+  .mainLogo {
+    transform: scale(0.6);
+    margin-right: 0px;
+    margin-left: 35px;
+    }
+  
+    #anchorTitle{
+      margin-left: -30px;
+    }
+  
+  .desktopOption{
+    display:none;
+  }
+   
+  h1{
+    font-family:'fruityKiwi', sans-serif;
+    font-weight: 900;  
+    font-size: 1.3rem;
+    margin: 0px -0.4em;        
+    white-space: nowrap;
+  }
+  
+  #subTitle{
+  font-weight:lighter;
+  font-size: 0.75rem;
+  white-space: nowrap; /* this makes sure stuff never breaks into 2 lines*/
+  }
+
+  #clickToOpen{
+    font-size:2vh; 
+    line-height: 2em;
+    padding:1.5vh 6vw; /* specs can be changed depending on device*/
+    overflow-x:hidden;
+    display:flex;
+    align-items: center;
+    justify-content: flex-end;
+    background-color:rgb(220, 220, 220);
+  }
+
+  .hamburgerMenu{
+    display:block;
+  }
+
+  .hamburgerMenu.clicked{
+    display:none;
+  }
+  
+  .hamburgerMenuClose{
+    display:none;
+  }
+
+  .hamburgerMenuClose.clicked{
+    display:block;
+    font-weight: 100; 
+    font-size: 2.5rem; 
+    line-height: 0px; 
+    margin:0px;
+    padding: 20px 0px;
+    transform: scaleY(0.75);
+  }
+
+  nav{
+  display:block;
+  max-width:100vw;
+  height:5.5vh; /*ANCHOR NAVIGATION BAR PHONE HEIGHT*/
+      background-color: white;
+      border-radius:0vw;
+      border-top: 1px solid black;
+      border-bottom: 1px solid black;
+      overflow:hidden;
+      transition:width 0.25s ease, height 0.25s ease;
+  }
+  
+  nav.clicked{
+      background-color: white;
+      max-width:100vw;
+      height:100vh;
+      border-bottom: none;
+      border-radius:0vw;
+      overflow:hidden;
+  }
+  
+  nav ul{
+    display: block;
+    /* Optional: adds spacing so items do not hug the bars tightly */
+    white-space: wrap;     /* Prevents items from wrapping to a new line */
+    width:100vw;
+    font-size: 1em;
+    align-items: center;
+    height:fit-content;
+    width:50vw;
+    margin:0vw;
+    padding:0vw;
+    border-radius:0vw;
+    overflow-x: visible;
+  }
+  
+  nav li{
+    padding:0vw;
+    border-top: solid black 1px;
+    border-right: none;
+    width:100vw;
+    white-space:nowrap;
+  }
+  
+  nav li:last-child{
+      border-bottom:none;
+  }
+  
+  nav li a{
+    height: fit-content;       /* stretches to fill the li's full height, including the padding area */
+    padding: 5vh 100vw 5vh 4vw;   /*top, right, bottom, and left*/
+  }
+  
+  
+  nav li:hover{
+    font-weight: 800;
+    background-color:rgb(200, 200, 200)
+    }
+  /* ======================================= */
+  /* ======================================= */
+  /* ======================================= */
+/* HOMEPAGE STICKY HEADER ON PHONE */    
+
+/* LOBBY IMAGE STUFF ON PHONE ________________________________________________________________________________________________________________________________________________ */    
+    #sectionName{
+      font-weight: 100;
+      white-space: nowrap; /* this makes sure stuff never breaks into 2 lines*/
+      padding: 2vw;
+      padding-left: 10vw;
+      font-size:8vw;
+  }
+  .lobby-image img{
+  height:50vw;
+  }
+/* LOBBY IMAGE STUFF ON PHONE */    
+
+/* Home specific items ________________________________________________________________________________________________________________________________________________ */
+.lobby-image-home {
+  height: 100%;      /* same height you already have */
+}
+
+.portfolio-item-home{
+  width:41vw;
+  height: 40vw;
+  overflow: hidden;
+  position: relative; 
+  overflow: hidden;
+  }
+
+.portfolio-item-home:hover figcaption {
+  font-size:1.4rem;
+  }
+  
+/*(Progarmming Design) Programming.HTML Main Project thumnail stuff ________________________________________________________________________________________________________________________________________________ */
+/*.program-thumbnail-background{
+  background-color: white;
+  display:flex;
+  flex-wrap: wrap;
+}*/
+
+.program-thumbnail{
+  width: 100%;
+  max-height:100%;
+  position:relative;
+  border: none;
+}
+
+.program-thumbnail img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+
+/*.program-thumbnail-background .description{
+  width:80%;
+  padding:4vh;
+  margin:0px;
+}*/
+
+.lobby-video {
+  display:flex;
+  max-width:40vw;
+  height:100%;
+  margin: 0px;
+  padding: 1vw 1vw;
+  flex-shrink: 0; 
+}
+
+.lobby-video iframe{
+  max-width:40vw;
+  height:100%;
+}
+
+.videoImageRotate{
+  display:none;
+}
+/*(Progarmming Design) Programming.HTML Main Project thumnail stuff */
+
+/* PORTFOLIO ITEM STUFF ON PHONE ________________________________________________________________________________________________________________________________________________ */    
+details summary {
+  padding-left: 8vw;
+}
+
+.year{
+  padding-left:8vw;
+}
+
+.workRow{
+  display: flex;
+  flex-direction: column;
+  display:grid;
+  grid-template-columns: repeat(1, 1fr); /* Creates 3 equal columns */
+  row-gap:6vw;
+  padding: 3vw 10vw;
+}
+
+.scroll-btn {
+  display:none;
+}
+
+.subCategory{ /*so far only used in Programming.html*/
+  padding-bottom:2vw;
+  padding-left: 8vw;
+}
+
+#description {
+  padding: 4vw 8vw;
+  max-width: 100%;
+  font-size: 1em;
+  line-height: 24px;
+}
+
+.about{
+  padding: 2vw 8vw;
+  }
+
+      section{
+        padding:4vw 2vw;
+        height:fit-content;
+      }
+
+      .projectTitle{
+        font-weight: 100;
+        white-space: wrap;
+        margin-left: 0.25em;
+        margin-top: 0em;
+        margin-bottom: 0.5em;
+        }
+
+    .featured-item-section{
+      display: flex;
+      flex-direction: column;
+      display: grid;
+      grid-template-columns: repeat(1, 1fr); /* Creates 3 equal columns */
+      gap: 5px; /* 10px vertical gap, 20px horizontal gap */
+      width: 100%;
+    }
+
+    figure{
+      width: 100%;
+      height: 40vw;
+      position: relative;   /* this line is the key to letting the overlay work on each grid image */
+      overflow: hidden;
+      border: 0.5px solid black;
+      aspect-ratio: 1 / 1; /* Makes the height always match the shrinking width */
+    }
+      
+    figure img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        display: block;
+      }
+
+      .description{
+        max-width: 80%;
+        white-space: wrap;
+        font-size: 0.8em;
+        line-height: 1.5em;
+        margin: 1em 0.25em
+        /*border: 2px solid red;*/
+        }
+
+      /*___V VIDEO SECTION V___*/
+.featured-item-section-video{
+  display: flex;
+  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr); 
+  width: 100%;
+}
+/*___^ VIDEO SECION ^___*/
+
+/*___V VIDEO ITEM V___*/
+/* Specifically for Single Videos instead of grid (started working on this in the marketing page)*/
+.portfolio-item-video{
+  display:flex;
+  width: 100%;
+  height: 40vw;
+  border: 0.5px solid black;
+  aspect-ratio: 1 / 1; /* Makes the height always match the shrinking width */
+  position: relative;   /* this is the missing piece — anchors the overlay here specifically */
+  overflow: hidden;
+}
+
+.portfolio-item-video img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+/*___^ VIDEO ITEM ^___*/
+/* PORTFOLIO ITEM STUFF ON PHONE*/    
+
+/*FOOTER ON PHONE ________________________________________________________________________________________________________________________________________________ */
+  footer{
+    padding: 8vw;
+    background-color: rgb(220, 220, 220); 
+    row-gap: 4vw;
+    margin-left: 0px;
+    }
+
+    footer h2{
+    font-weight: bold;
+    }
+
+    footer ul{
+      margin:0px;
+    }
+
+    footer li{
+      font-size: 0.75em;
+      line-height: 28px;
+      white-space: wrap;
+    }
+
+    .screenCompatibleFiller{
+      height:20vw; 
+      background-color: rgb(220, 220, 220);
+    }
+/*FOOTER ON PHONE*/
+
+  }
+  /*==========================================================*/
